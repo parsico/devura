@@ -78,7 +78,7 @@ Screenshots use a local demonstration workspace. Account status and service avai
 
 1. Download and install the Windows app.
 2. Open a project folder.
-3. Connect a coding account or choose your model provider.
+3. Connect a coding account / choose your model provider.
 4. Describe your task and follow the changes in your workspace.
 
 ## About this repository
