@@ -53,7 +53,7 @@ Service availability and usage limits depend on the connected account and provid
 
 Run **Devura-Setup-0.3.77.exe** and follow the setup steps. Existing Windows installations can check for updates inside Devura. The installer SHA-256 checksum is included in the [release notes](https://github.com/parsico/devura/releases/tag/v0.3.77).
 
-Open the macOS DMG and drag Devura to **Applications**. This build has no Apple Developer notarization; if macOS blocks opening, review **System Settings ? Privacy & Security**. Desktop computer control and keyboard layout correction currently remain Windows-only.
+Open the macOS DMG and drag Devura to **Applications**. This build has no Apple Developer notarization; if macOS blocks opening, review **System Settings ? Privacy & Security**. Desktop computer control remains Windows-only. Persian/English keyboard text correction is available on Windows and macOS.
 
 ![Devura on macOS Apple Silicon](docs/images/macos-apple-silicon.png)
 
