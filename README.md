@@ -4,7 +4,7 @@
 <p align="center">An AI coding workspace for Windows and Apple Silicon Macs: your models, code editor, terminal and browser in one place.</p>
 
 <p align="center">
-<a href="https://github.com/parsico/devura/releases/download/v0.3.77/Devura-Setup-0.3.77.exe"><img src="docs/badges/windows-download.svg" alt="Download for Windows"></a>
+<a href="https://github.com/parsico/devura/releases/download/v0.3.83/Devura-Setup-0.3.83.exe"><img src="docs/badges/windows-download.svg" alt="Download for Windows"></a>
 <a href="https://github.com/parsico/devura/stargazers"><img src="docs/badges/github-star.svg" alt="Star Devura on GitHub"></a>
 </p>
 
@@ -39,19 +39,19 @@ Service availability and usage limits depend on the connected account and provid
 ## Download Devura
 
 <p align="center">
-<a href="https://github.com/parsico/devura/releases/download/v0.3.77/Devura-Setup-0.3.77.exe"><img src="docs/badges/windows-download.svg" alt="Download Windows x64"></a>
+<a href="https://github.com/parsico/devura/releases/download/v0.3.83/Devura-Setup-0.3.83.exe"><img src="docs/badges/windows-download.svg" alt="Download Windows x64"></a>
 <img src="docs/badges/macos-soon.svg" alt="macOS — coming soon">
 <img src="docs/badges/linux-soon.svg" alt="Linux — coming soon">
 </p>
 
 | Platform | Status | Download |
 | --- | --- | --- |
-| ![Windows](docs/badges/windows.svg) | **0.3.77 · Windows x64** | [Download installer](https://github.com/parsico/devura/releases/download/v0.3.77/Devura-Setup-0.3.77.exe) |
+| ![Windows](docs/badges/windows.svg) | **0.3.83 · Windows x64** | [Download installer](https://github.com/parsico/devura/releases/download/v0.3.83/Devura-Setup-0.3.83.exe) |
 | macOS Apple Silicon | **0.3.77 ? ARM64** | [Download DMG](https://github.com/parsico/devura/releases/download/v0.3.77/Devura-0.3.77-macos-arm64.dmg) |
 | macOS Intel | **Coming soon** | Not available yet |
 | Linux | **Coming soon** | Not available yet |
 
-Run **Devura-Setup-0.3.77.exe** and follow the setup steps. Existing Windows installations can check for updates inside Devura. The installer SHA-256 checksum is included in the [release notes](https://github.com/parsico/devura/releases/tag/v0.3.77).
+Run **Devura-Setup-0.3.83.exe** and follow the setup steps. Existing Windows installations can check for updates inside Devura. The installer SHA-256 checksum is included in the [release notes](https://github.com/parsico/devura/releases/tag/v0.3.83).
 
 Open the macOS DMG and drag Devura to **Applications**. This build has no Apple Developer notarization; if macOS blocks opening, review **System Settings ? Privacy & Security**. Desktop computer control remains Windows-only. Persian/English keyboard text correction is available on Windows and macOS.
 
