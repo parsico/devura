@@ -47,7 +47,7 @@ Service availability and usage limits depend on the connected account and provid
 | Platform | Status | Download |
 | --- | --- | --- |
 | ![Windows](docs/badges/windows.svg) | **0.3.83 · Windows x64** | [Download installer](https://github.com/parsico/devura/releases/download/v0.3.83/Devura-Setup-0.3.83.exe) |
-| macOS Apple Silicon | **0.3.77 ? ARM64** | [Download DMG](https://github.com/parsico/devura/releases/download/v0.3.77/Devura-0.3.77-macos-arm64.dmg) |
+| macOS Apple Silicon | **0.3.85 ? ARM64** | [Download DMG](https://github.com/parsico/devura/releases/download/v0.3.85/Devura-0.3.85-macos-arm64.dmg) |
 | macOS Intel | **Coming soon** | Not available yet |
 | Linux | **Coming soon** | Not available yet |
 

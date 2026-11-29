@@ -44,7 +44,7 @@
 
 <p align="center">
 <a href="https://github.com/parsico/devura/releases/download/v0.3.83/Devura-Setup-0.3.83.exe"><img src="docs/badges/windows-download-fa.svg" alt="دانلود ویندوز ۶۴ بیت"></a>
-<a href="https://github.com/parsico/devura/releases/download/v0.3.77/Devura-0.3.77-macos-arm64.dmg"><img src="docs/badges/macos-download.svg" alt="macOS Apple Silicon"></a>
+<a href="https://github.com/parsico/devura/releases/download/v0.3.85/Devura-0.3.85-macos-arm64.dmg"><img src="docs/badges/macos-download.svg" alt="macOS Apple Silicon"></a>
 <img src="docs/badges/linux-soon-fa.svg" alt="لینوکس؛ به‌زودی">
 </p>
 
@@ -53,7 +53,7 @@
 | پلتفرم | وضعیت | دریافت |
 | --- | --- | --- |
 | ویندوز ۶۴ بیت | **نسخهٔ 0.3.77** | [دانلود فایل نصبی](https://github.com/parsico/devura/releases/download/v0.3.83/Devura-Setup-0.3.83.exe) |
-| macOS Apple Silicon | **0.3.77 ARM64** | [DMG](https://github.com/parsico/devura/releases/download/v0.3.77/Devura-0.3.77-macos-arm64.dmg) |
+| macOS Apple Silicon | **0.3.85 ARM64** | [DMG](https://github.com/parsico/devura/releases/download/v0.3.85/Devura-0.3.85-macos-arm64.dmg) |
 | macOS Intel | Coming soon | ? |
 | لینوکس | **به‌زودی** | هنوز منتشر نشده است |
 
