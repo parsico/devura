@@ -44,7 +44,7 @@
 
 <p align="center">
 <a href="https://github.com/parsico/devura/releases/download/v0.3.76/Devura-Setup-0.3.76.exe"><img src="docs/badges/windows-download-fa.svg" alt="دانلود ویندوز ۶۴ بیت"></a>
-<img src="docs/badges/macos-soon-fa.svg" alt="مک؛ به‌زودی">
+<a href="https://github.com/parsico/devura/releases/download/v0.3.76/Devura-0.3.76-macos-arm64.dmg"><img src="docs/badges/macos-download.svg" alt="macOS Apple Silicon"></a>
 <img src="docs/badges/linux-soon-fa.svg" alt="لینوکس؛ به‌زودی">
 </p>
 
@@ -53,7 +53,8 @@
 | پلتفرم | وضعیت | دریافت |
 | --- | --- | --- |
 | ویندوز ۶۴ بیت | **نسخهٔ 0.3.76** | [دانلود فایل نصبی](https://github.com/parsico/devura/releases/download/v0.3.76/Devura-Setup-0.3.76.exe) |
-| مک | **به‌زودی** | هنوز منتشر نشده است |
+| macOS Apple Silicon | **0.3.76 ARM64** | [DMG](https://github.com/parsico/devura/releases/download/v0.3.76/Devura-0.3.76-macos-arm64.dmg) |
+| macOS Intel | Coming soon | ? |
 | لینوکس | **به‌زودی** | هنوز منتشر نشده است |
 
 فایل **Devura-Setup-0.3.76.exe** را اجرا و مراحل نصب را دنبال کنید. در نسخه‌های قبلی ویندوز، بررسی آپدیت داخل برنامه هم در دسترس است. هش SHA-256 فایل در [یادداشت انتشار](https://github.com/parsico/devura/releases/tag/v0.3.76) قرار دارد.

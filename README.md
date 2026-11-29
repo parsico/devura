@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/brand.png" width="88" alt="Devura"></p>
 <h1 align="center">Devura</h1>
 <p align="center"><strong>Your code. Your pace. Devura.</strong></p>
-<p align="center">An AI coding workspace for Windows: your models, code editor, terminal and browser in one place.</p>
+<p align="center">An AI coding workspace for Windows and Apple Silicon Macs: your models, code editor, terminal and browser in one place.</p>
 
 <p align="center">
 <a href="https://github.com/parsico/devura/releases/download/v0.3.76/Devura-Setup-0.3.76.exe"><img src="docs/badges/windows-download.svg" alt="Download for Windows"></a>
@@ -47,10 +47,15 @@ Service availability and usage limits depend on the connected account and provid
 | Platform | Status | Download |
 | --- | --- | --- |
 | ![Windows](docs/badges/windows.svg) | **0.3.76 · Windows x64** | [Download installer](https://github.com/parsico/devura/releases/download/v0.3.76/Devura-Setup-0.3.76.exe) |
-| macOS | **Coming soon** | Not available yet |
+| macOS Apple Silicon | **0.3.76 ? ARM64** | [Download DMG](https://github.com/parsico/devura/releases/download/v0.3.76/Devura-0.3.76-macos-arm64.dmg) |
+| macOS Intel | **Coming soon** | Not available yet |
 | Linux | **Coming soon** | Not available yet |
 
 Run **Devura-Setup-0.3.76.exe** and follow the setup steps. Existing Windows installations can check for updates inside Devura. The installer SHA-256 checksum is included in the [release notes](https://github.com/parsico/devura/releases/tag/v0.3.76).
+
+Open the macOS DMG and drag Devura to **Applications**. This build has no Apple Developer notarization; if macOS blocks opening, review **System Settings ? Privacy & Security**. Desktop computer control and keyboard layout correction currently remain Windows-only.
+
+![Devura on macOS Apple Silicon](docs/images/macos-apple-silicon.png)
 
 ## A closer look
 
