@@ -4,7 +4,7 @@
 <p align="center">An AI coding workspace for Windows: your models, code editor, terminal and browser in one place.</p>
 
 <p align="center">
-<a href="https://github.com/parsico/devura/releases/download/v0.3.45/Devura-Setup-0.3.45.exe"><img src="docs/badges/windows-download.svg" alt="Download for Windows"></a>
+<a href="https://github.com/parsico/devura/releases/download/v0.3.62/Devura-Setup-0.3.62.exe"><img src="docs/badges/windows-download.svg" alt="Download for Windows"></a>
 <a href="https://github.com/parsico/devura/stargazers"><img src="docs/badges/github-star.svg" alt="Star Devura on GitHub"></a>
 </p>
 
@@ -39,18 +39,18 @@ Service availability and usage limits depend on the connected account and provid
 ## Download Devura
 
 <p align="center">
-<a href="https://github.com/parsico/devura/releases/download/v0.3.45/Devura-Setup-0.3.45.exe"><img src="docs/badges/windows-download.svg" alt="Download Windows x64"></a>
+<a href="https://github.com/parsico/devura/releases/download/v0.3.62/Devura-Setup-0.3.62.exe"><img src="docs/badges/windows-download.svg" alt="Download Windows x64"></a>
 <img src="docs/badges/macos-soon.svg" alt="macOS — coming soon">
 <img src="docs/badges/linux-soon.svg" alt="Linux — coming soon">
 </p>
 
 | Platform | Status | Download |
 | --- | --- | --- |
-| ![Windows](docs/badges/windows.svg) | **0.3.45 · Windows x64** | [Download installer](https://github.com/parsico/devura/releases/download/v0.3.45/Devura-Setup-0.3.45.exe) |
+| ![Windows](docs/badges/windows.svg) | **0.3.62 · Windows x64** | [Download installer](https://github.com/parsico/devura/releases/download/v0.3.62/Devura-Setup-0.3.62.exe) |
 | macOS | **Coming soon** | Not available yet |
 | Linux | **Coming soon** | Not available yet |
 
-Run **Devura-Setup-0.3.45.exe** and follow the setup steps. Existing Windows installations can check for updates inside Devura. The installer SHA-256 checksum is included in the [release notes](https://github.com/parsico/devura/releases/tag/v0.3.45).
+Run **Devura-Setup-0.3.62.exe** and follow the setup steps. Existing Windows installations can check for updates inside Devura. The installer SHA-256 checksum is included in the [release notes](https://github.com/parsico/devura/releases/tag/v0.3.62).
 
 ## A closer look
 

@@ -4,7 +4,7 @@
 <p align="center">مدل‌ها، پروژه‌ها، ویرایشگر، ترمینال و مرورگر؛ در یک فضای کاری.</p>
 
 <p align="center">
-<a href="https://github.com/parsico/devura/releases/download/v0.3.45/Devura-Setup-0.3.45.exe"><img src="docs/badges/windows-download-fa.svg" alt="دانلود برای ویندوز"></a>
+<a href="https://github.com/parsico/devura/releases/download/v0.3.62/Devura-Setup-0.3.62.exe"><img src="docs/badges/windows-download-fa.svg" alt="دانلود برای ویندوز"></a>
 <a href="https://github.com/parsico/devura/stargazers"><img src="docs/badges/github-star-fa.svg" alt="ستاره به دوورا"></a>
 </p>
 
@@ -43,7 +43,7 @@
 </div>
 
 <p align="center">
-<a href="https://github.com/parsico/devura/releases/download/v0.3.45/Devura-Setup-0.3.45.exe"><img src="docs/badges/windows-download-fa.svg" alt="دانلود ویندوز ۶۴ بیت"></a>
+<a href="https://github.com/parsico/devura/releases/download/v0.3.62/Devura-Setup-0.3.62.exe"><img src="docs/badges/windows-download-fa.svg" alt="دانلود ویندوز ۶۴ بیت"></a>
 <img src="docs/badges/macos-soon-fa.svg" alt="مک؛ به‌زودی">
 <img src="docs/badges/linux-soon-fa.svg" alt="لینوکس؛ به‌زودی">
 </p>
@@ -52,11 +52,11 @@
 
 | پلتفرم | وضعیت | دریافت |
 | --- | --- | --- |
-| ویندوز ۶۴ بیت | **نسخهٔ 0.3.45** | [دانلود فایل نصبی](https://github.com/parsico/devura/releases/download/v0.3.45/Devura-Setup-0.3.45.exe) |
+| ویندوز ۶۴ بیت | **نسخهٔ 0.3.62** | [دانلود فایل نصبی](https://github.com/parsico/devura/releases/download/v0.3.62/Devura-Setup-0.3.62.exe) |
 | مک | **به‌زودی** | هنوز منتشر نشده است |
 | لینوکس | **به‌زودی** | هنوز منتشر نشده است |
 
-فایل **Devura-Setup-0.3.45.exe** را اجرا و مراحل نصب را دنبال کنید. در نسخه‌های قبلی ویندوز، بررسی آپدیت داخل برنامه هم در دسترس است. هش SHA-256 فایل در [یادداشت انتشار](https://github.com/parsico/devura/releases/tag/v0.3.45) قرار دارد.
+فایل **Devura-Setup-0.3.62.exe** را اجرا و مراحل نصب را دنبال کنید. در نسخه‌های قبلی ویندوز، بررسی آپدیت داخل برنامه هم در دسترس است. هش SHA-256 فایل در [یادداشت انتشار](https://github.com/parsico/devura/releases/tag/v0.3.62) قرار دارد.
 
 ## نگاهی به برنامه
 
