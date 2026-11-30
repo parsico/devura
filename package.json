@@ -1,6 +1,6 @@
 {
   "name": "devura-public",
-  "version": "0.3.28",
+  "version": "0.3.98",
   "private": true,
   "description": "Devura distribution, documentation and standalone UI preview",
   "scripts": {
