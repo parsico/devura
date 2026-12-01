@@ -4,7 +4,7 @@
 <p align="center">مدل‌ها، پروژه‌ها، ویرایشگر، ترمینال و مرورگر؛ در یک فضای کاری.</p>
 
 <p align="center">
-<a href="https://github.com/parsico/devura/releases/download/v0.3.98/Devura-Setup-0.3.98.exe"><img src="docs/badges/windows-download-fa.svg" alt="دانلود برای ویندوز"></a>
+<a href="https://github.com/parsico/devura/releases/download/v4.0.0/Devura-Setup-4.0.0.exe"><img src="docs/badges/windows-download-fa.svg" alt="دانلود برای ویندوز"></a>
 <a href="https://github.com/parsico/devura/stargazers"><img src="docs/badges/github-star-fa.svg" alt="ستاره به دوورا"></a>
 </p>
 
@@ -43,8 +43,8 @@
 </div>
 
 <p align="center">
-<a href="https://github.com/parsico/devura/releases/download/v0.3.98/Devura-Setup-0.3.98.exe"><img src="docs/badges/windows-download-fa.svg" alt="دانلود ویندوز ۶۴ بیت"></a>
-<a href="https://github.com/parsico/devura/releases/download/v0.3.98/Devura-0.3.98-macos-arm64.dmg"><img src="docs/badges/macos-download.svg" alt="macOS Apple Silicon"></a>
+<a href="https://github.com/parsico/devura/releases/download/v4.0.0/Devura-Setup-4.0.0.exe"><img src="docs/badges/windows-download-fa.svg" alt="دانلود ویندوز ۶۴ بیت"></a>
+<a href="https://github.com/parsico/devura/releases/download/v4.0.0/Devura-4.0.0-macos-arm64.dmg"><img src="docs/badges/macos-download.svg" alt="macOS Apple Silicon"></a>
 <img src="docs/badges/linux-soon-fa.svg" alt="لینوکس؛ به‌زودی">
 </p>
 
@@ -52,12 +52,12 @@
 
 | پلتفرم | وضعیت | دریافت |
 | --- | --- | --- |
-| ویندوز ۶۴ بیت | **نسخهٔ 0.3.77** | [دانلود فایل نصبی](https://github.com/parsico/devura/releases/download/v0.3.98/Devura-Setup-0.3.98.exe) |
-| macOS Apple Silicon | **0.3.98 ARM64** | [DMG](https://github.com/parsico/devura/releases/download/v0.3.98/Devura-0.3.98-macos-arm64.dmg) |
+| ویندوز ۶۴ بیت | **نسخهٔ 4.0.0** | [دانلود فایل نصبی](https://github.com/parsico/devura/releases/download/v4.0.0/Devura-Setup-4.0.0.exe) |
+| macOS Apple Silicon | **4.0.0 ARM64** | [DMG](https://github.com/parsico/devura/releases/download/v4.0.0/Devura-4.0.0-macos-arm64.dmg) |
 | macOS Intel | Coming soon | ? |
 | لینوکس | **به‌زودی** | هنوز منتشر نشده است |
 
-فایل **Devura-Setup-0.3.98.exe** را اجرا و مراحل نصب را دنبال کنید. در نسخه‌های قبلی ویندوز، بررسی آپدیت داخل برنامه هم در دسترس است. هش SHA-256 فایل در [یادداشت انتشار](https://github.com/parsico/devura/releases/tag/v0.3.98) قرار دارد.
+فایل **Devura-Setup-4.0.0.exe** را اجرا و مراحل نصب را دنبال کنید. در نسخه‌های قبلی ویندوز، بررسی آپدیت داخل برنامه هم در دسترس است. هش SHA-256 فایل در [یادداشت انتشار](https://github.com/parsico/devura/releases/tag/v4.0.0) قرار دارد.
 
 ## نگاهی به برنامه
 
