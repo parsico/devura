@@ -4,7 +4,7 @@
 <p align="center">An AI coding workspace for Windows and Apple Silicon Macs: your models, code editor, terminal and browser in one place.</p>
 
 <p align="center">
-<a href="https://github.com/parsico/devura/releases/download/v4.0.1/Devura-Setup-4.0.1.exe"><img src="docs/badges/windows-download.svg" alt="Download for Windows"></a>
+<a href="https://github.com/parsico/devura/releases/download/v4.0.2/Devura-Setup-4.0.2.exe"><img src="docs/badges/windows-download.svg" alt="Download for Windows"></a>
 <a href="https://github.com/parsico/devura/stargazers"><img src="docs/badges/github-star.svg" alt="Star Devura on GitHub"></a>
 </p>
 
@@ -25,7 +25,7 @@
 
 ## Devura 4
 
-**Windows 4.0.1:** reduced retained memory, lighter long conversations, safer Agent session handling and improved voice/update behavior. [Release notes](https://github.com/parsico/devura/releases/tag/v4.0.1). macOS Apple Silicon remains on 4.0.0.
+**Windows 4.0.2:** reduced retained memory, lighter long conversations, safer Agent session handling and improved voice/update behavior. [Release notes](https://github.com/parsico/devura/releases/tag/v4.0.2). macOS Apple Silicon remains on 4.0.0.
 
 Windows x64 and macOS Apple Silicon builds are available. Version 4 brings independent concurrent conversations, a persistent task queue, local Persian and English dictation, and the Hey Devura voice assistant into the workspace. Agent activity stays visible in wide task cards, with bilingual message layout and separate per-chat model choices.
 
@@ -45,19 +45,19 @@ Service availability and usage limits depend on the connected account and provid
 ## Download Devura
 
 <p align="center">
-<a href="https://github.com/parsico/devura/releases/download/v4.0.1/Devura-Setup-4.0.1.exe"><img src="docs/badges/windows-download.svg" alt="Download Windows x64"></a>
+<a href="https://github.com/parsico/devura/releases/download/v4.0.2/Devura-Setup-4.0.2.exe"><img src="docs/badges/windows-download.svg" alt="Download Windows x64"></a>
 <a href="https://github.com/parsico/devura/releases/download/v4.0.0/Devura-4.0.0-macos-arm64.dmg"><img src="docs/badges/macos-download.svg" alt="Download macOS Apple Silicon"></a>
 <img src="docs/badges/linux-soon.svg" alt="Linux — coming soon">
 </p>
 
 | Platform | Status | Download |
 | --- | --- | --- |
-| ![Windows](docs/badges/windows.svg) | **4.0.1 · Windows x64** | [Download installer](https://github.com/parsico/devura/releases/download/v4.0.1/Devura-Setup-4.0.1.exe) |
+| ![Windows](docs/badges/windows.svg) | **4.0.2 · Windows x64** | [Download installer](https://github.com/parsico/devura/releases/download/v4.0.2/Devura-Setup-4.0.2.exe) |
 | macOS Apple Silicon | **4.0.0 - ARM64** | [Download DMG](https://github.com/parsico/devura/releases/download/v4.0.0/Devura-4.0.0-macos-arm64.dmg) |
 | macOS Intel | **Coming soon** | Not available yet |
 | Linux | **Coming soon** | Not available yet |
 
-Run **Devura-Setup-4.0.1.exe** and follow the setup steps. Existing Windows installations can check for updates inside Devura. The installer SHA-256 checksum is included in the [release notes](https://github.com/parsico/devura/releases/tag/v4.0.1).
+Run **Devura-Setup-4.0.2.exe** and follow the setup steps. Existing Windows installations can check for updates inside Devura. The installer SHA-256 checksum is included in the [release notes](https://github.com/parsico/devura/releases/tag/v4.0.2).
 
 Open the macOS DMG and drag Devura to **Applications**. This build has no Apple Developer notarization; if macOS blocks opening, review **System Settings → Privacy & Security**. Desktop computer control remains Windows-only. Persian/English keyboard text correction is available on Windows and macOS.
 
