@@ -2,7 +2,7 @@
 
 [Back to the overview](../README.md) | [Persian gallery](SCREENSHOTS.fa.md)
 
-Actual desktop screenshots with local demonstration data. No personal accounts or API keys are shown.
+Captured from the published Devura 4.0.0 Windows application with local demonstration data. No personal accounts or API keys are shown.
 
 ## Workspace
 

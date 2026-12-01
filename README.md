@@ -23,6 +23,10 @@
 
 ![Devura workspace](docs/images/workspace.png)
 
+## Devura 4
+
+Windows x64 and macOS Apple Silicon builds are available. Version 4 brings independent concurrent conversations, a persistent task queue, local Persian and English dictation, and the Hey Devura voice assistant into the workspace. Agent activity stays visible in wide task cards, with bilingual message layout and separate per-chat model choices.
+
 ## Your workspace, connected
 
 | | |
@@ -53,7 +57,7 @@ Service availability and usage limits depend on the connected account and provid
 
 Run **Devura-Setup-4.0.0.exe** and follow the setup steps. Existing Windows installations can check for updates inside Devura. The installer SHA-256 checksum is included in the [release notes](https://github.com/parsico/devura/releases/tag/v4.0.0).
 
-Open the macOS DMG and drag Devura to **Applications**. This build has no Apple Developer notarization; if macOS blocks opening, review **System Settings ? Privacy & Security**. Desktop computer control remains Windows-only. Persian/English keyboard text correction is available on Windows and macOS.
+Open the macOS DMG and drag Devura to **Applications**. This build has no Apple Developer notarization; if macOS blocks opening, review **System Settings → Privacy & Security**. Desktop computer control remains Windows-only. Persian/English keyboard text correction is available on Windows and macOS.
 
 ![Devura on macOS Apple Silicon](docs/images/macos-apple-silicon.png)
 
@@ -81,7 +85,7 @@ Screenshots use a local demonstration workspace. Account status and service avai
 
 ## Get started
 
-1. Download and install the Windows app.
+1. Download the build for Windows x64 or macOS Apple Silicon and install it.
 2. Open a project folder.
 3. Connect a coding account / choose your model provider.
 4. Describe your task and follow the changes in your workspace.
