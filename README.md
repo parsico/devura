@@ -40,7 +40,7 @@ Service availability and usage limits depend on the connected account and provid
 
 <p align="center">
 <a href="https://github.com/parsico/devura/releases/download/v4.0.0/Devura-Setup-4.0.0.exe"><img src="docs/badges/windows-download.svg" alt="Download Windows x64"></a>
-<img src="docs/badges/macos-soon.svg" alt="macOS — coming soon">
+<a href="https://github.com/parsico/devura/releases/download/v4.0.0/Devura-4.0.0-macos-arm64.dmg"><img src="docs/badges/macos-download.svg" alt="Download macOS Apple Silicon"></a>
 <img src="docs/badges/linux-soon.svg" alt="Linux — coming soon">
 </p>
 
