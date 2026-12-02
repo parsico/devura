@@ -16,6 +16,10 @@ Steer requires a supported, ready running agent and text-only input. A task targ
 
 Check available storage, network access and the matching processor architecture. Update downloads verify size and checksum. Keep the full application directory together when using a no-install build.
 
+## Slow rendering or graphics freezes
+
+In **Appearance**, enable **Graphics optimization** and restart Devura. This reduces effects and uses software rendering; compare performance on your device before keeping the setting. Include your graphics mode and whether you are using a virtual machine or remote desktop when reporting a freeze.
+
 ## Dictation
 
 Check microphone access and the selected input device. Dictation is local; initial setup may need a verified model download. Click the microphone to start or stop listening, and Send to submit a message.
