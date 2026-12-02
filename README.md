@@ -71,7 +71,7 @@ The following screenshots use isolated demonstration data, not private user conv
 
 ## Compatibility and trust
 
-Windows 10/11 and macOS 13+ are supported targets; Linux packages require glibc 2.35+. No 32-bit packages are provided. Native computer control is available on Windows and macOS; macOS needs Screen Recording and Accessibility permission. Linux uses browser automation and local command tools.
+Windows 10/11 and macOS 13.5+ are supported targets; Linux packages require glibc 2.35+. No 32-bit packages are provided. Native computer control is available on Windows and on macOS 15+; macOS needs Screen Recording and Accessibility permission. Linux uses browser automation and local command tools.
 
 macOS builds are ad-hoc signed and not Apple notarized. Windows installers are not Authenticode signed. Download from official releases and verify checksums.
 
