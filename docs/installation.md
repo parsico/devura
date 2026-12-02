@@ -4,7 +4,7 @@
 
 | System | Processor | Packages |
 | --- | --- | --- |
-| Windows 10/11 | x64 or ARM64 | Installer or complete no-install ZIP |
+| Windows 10/11 | x64 | Installer or complete no-install ZIP |
 | macOS 13.5+ | Intel x64 or Apple Silicon ARM64 | DMG or application ZIP |
 | Linux | x64 or ARM64, glibc 2.35+ | AppImage, deb, rpm or tar.gz |
 
@@ -16,4 +16,4 @@ macOS: open the DMG and drag Devura to Applications. The bundled coding runtime 
 
 Linux: install deb/rpm through your package manager, or mark the AppImage executable and launch it. AppImage may require FUSE support. The tar.gz includes the complete unpacked application. Native desktop input is not included on Linux.
 
-32-bit processors are not supported. Account and provider availability can differ by operating system and architecture.
+Native Windows ARM64 packages are not included because packaged Agent validation has not passed. 32-bit processors are not supported. Account and provider availability can differ by operating system and architecture.
