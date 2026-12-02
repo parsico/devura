@@ -25,7 +25,7 @@
 
 ## Devura 4
 
-**Windows 4.0.2:** reduced retained memory, lighter long conversations, safer Agent session handling and improved voice/update behavior. [Release notes](https://github.com/parsico/devura/releases/tag/v4.0.2). macOS Apple Silicon remains on 4.0.0.
+**Windows 4.0.2:** reduced retained memory, lighter long conversations, safer Agent session handling and improved voice/update behavior. [Release notes](https://github.com/parsico/devura/releases/tag/v4.0.2). macOS Apple Silicon remains on 4.0.2.
 
 Windows x64 and macOS Apple Silicon builds are available. Version 4 brings independent concurrent conversations, a persistent task queue, local Persian and English dictation, and the Hey Devura voice assistant into the workspace. Agent activity stays visible in wide task cards, with bilingual message layout and separate per-chat model choices.
 
@@ -46,14 +46,14 @@ Service availability and usage limits depend on the connected account and provid
 
 <p align="center">
 <a href="https://github.com/parsico/devura/releases/download/v4.0.2/Devura-Setup-4.0.2.exe"><img src="docs/badges/windows-download.svg" alt="Download Windows x64"></a>
-<a href="https://github.com/parsico/devura/releases/download/v4.0.0/Devura-4.0.0-macos-arm64.dmg"><img src="docs/badges/macos-download.svg" alt="Download macOS Apple Silicon"></a>
+<a href="https://github.com/parsico/devura/releases/download/v4.0.2/Devura-4.0.2-macos-arm64.dmg"><img src="docs/badges/macos-download.svg" alt="Download macOS Apple Silicon"></a>
 <img src="docs/badges/linux-soon.svg" alt="Linux — coming soon">
 </p>
 
 | Platform | Status | Download |
 | --- | --- | --- |
 | ![Windows](docs/badges/windows.svg) | **4.0.2 · Windows x64** | [Download installer](https://github.com/parsico/devura/releases/download/v4.0.2/Devura-Setup-4.0.2.exe) |
-| macOS Apple Silicon | **4.0.0 - ARM64** | [Download DMG](https://github.com/parsico/devura/releases/download/v4.0.0/Devura-4.0.0-macos-arm64.dmg) |
+| macOS Apple Silicon | **4.0.2 - ARM64** | [Download DMG](https://github.com/parsico/devura/releases/download/v4.0.2/Devura-4.0.2-macos-arm64.dmg) |
 | macOS Intel | **Coming soon** | Not available yet |
 | Linux | **Coming soon** | Not available yet |
 
