@@ -1,0 +1,30 @@
+name: Bug report
+description: Report a reproducible Devura problem.
+title: "[Bug]: "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Devura version
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system and processor architecture
+      placeholder: Windows 11 ARM64, macOS 15 x64, Ubuntu 24.04 x64
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps and expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Actual behavior and redacted evidence
+      description: Do not include passwords, API keys, cookies or private project data.
+    validations:
+      required: true
