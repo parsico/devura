@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/brand.png" width="80" alt="Devura"></p>
-<h1 align="center">Devura</h1>
-<p align="center"><strong>AI coding workspace · Windows · macOS · Linux</strong></p>
-<p align="center"><a href="https://devura.me">Website</a> · <a href="docs/README.md">Documentation</a> · <a href="https://github.com/parsico/devura/releases">Releases</a> · <a href="https://github.com/parsico/devura/issues/new/choose">Report an issue</a></p>
+<h1 align="center">دوورا | Devura</h1>
+<p align="center"><strong>محیط کدنویسی با هوش مصنوعی برای ویندوز، مک و لینوکس</strong></p>
+<p align="center"><a href="https://devura.me/fa">وب‌سایت</a> · <a href="docs/README.md">مستندات</a> · <a href="https://github.com/parsico/devura/releases">نسخه‌ها</a> · <a href="https://github.com/parsico/devura/issues/new/choose">گزارش مشکل</a></p>
 <p align="center"><a href="README.md">English</a> · <a href="README.fa.md">فارسی</a></p>
 <p align="center"><img src="https://img.shields.io/github/v/release/parsico/devura?label=Release&amp;color=b6cdeb&amp;labelColor=111b29" alt="Latest release"> <img src="https://img.shields.io/github/downloads/parsico/devura/total?color=a8cf8e&amp;labelColor=111b29" alt="Release downloads"> <a href="https://github.com/parsico/devura/stargazers"><img src="https://img.shields.io/github/stars/parsico/devura?color=e8ca7b&amp;labelColor=111b29" alt="GitHub stars"></a></p>
 
