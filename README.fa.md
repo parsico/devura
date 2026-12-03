@@ -65,6 +65,8 @@
 
 تصاویر با یک پروژهٔ نمایشی محلی گرفته شده‌اند؛ وضعیت حساب‌ها و امکانات هر سرویس به تنظیمات شما بستگی دارد.
 
+![دوورا روی مک اپل سیلیکون](docs/images/macos-apple-silicon.png)
+
 | ویرایشگر کد و IntelliSense | اتصال حساب ایجنت‌ها |
 | :---: | :---: |
 | ![ویرایشگر کد دوورا با رنگ‌بندی TypeScript و ابزارهای پروژه](docs/images/code-editor.png) | ![اتصال Codex و Claude Code و Antigravity و GitHub Copilot در دوورا](docs/images/coding-accounts.png) |

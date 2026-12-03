@@ -67,6 +67,8 @@ The following screenshots use isolated demonstration data, not private user conv
 
 Screenshots use a local demonstration workspace. Account status and service availability depend on your setup.
 
+![Devura on macOS Apple Silicon](docs/images/macos-apple-silicon.png)
+
 | Code editor & IntelliSense | Coding Agent accounts |
 | :---: | :---: |
 | ![Devura TypeScript code editor with syntax highlighting and project tools](docs/images/code-editor.png) | ![Codex, Claude Code, Antigravity and GitHub Copilot account integrations](docs/images/coding-accounts.png) |
