@@ -59,16 +59,31 @@ Connected services have their own availability, pricing and usage limits. Genera
 
 The following screenshots use isolated demonstration data, not private user conversations.
 
-<details><summary>Palettes, periodic tables and matrices</summary>
-
 ![Devura visual chat with color-coded periodic elements and palette swatches](docs/images/visual-chat-4.0.3.png)
-
-</details>
-<details><summary>Connected flowcharts with branching and feedback paths</summary>
 
 ![Devura flowchart with terminators, input/output, a decision, storage and labeled branches](docs/images/flowchart-4.0.3.png)
 
-</details>
+## A closer look
+
+Screenshots use a local demonstration workspace. Account status and service availability depend on your setup.
+
+| Code editor & IntelliSense | Coding Agent accounts |
+| :---: | :---: |
+| ![Devura TypeScript code editor with syntax highlighting and project tools](docs/images/code-editor.png) | ![Codex, Claude Code, Antigravity and GitHub Copilot account integrations](docs/images/coding-accounts.png) |
+
+| Plugin Marketplace | Skills Marketplace |
+| :---: | :---: |
+| ![Devura plugin marketplace with MCP-powered developer tools](docs/images/plugin-marketplace.png) | ![Discover and install project skills from skills.sh](docs/images/skills-marketplace.png) |
+
+| Themes & personalization | Model providers |
+| :---: | :---: |
+| ![Devura desktop themes and appearance settings](docs/images/appearance.png) | ![AI model provider configuration in Devura](docs/images/model-providers.png) |
+
+| Network & proxy profiles | Project conversations |
+| :---: | :---: |
+| ![Devura proxy profiles and network subscription settings](docs/images/network-profiles.png) | ![AI project conversation with file references and message composer](docs/images/chat.png) |
+
+<p align="center"><a href="docs/SCREENSHOTS.md">View the full screenshot gallery &nearr;</a></p>
 
 ## Compatibility and trust
 
