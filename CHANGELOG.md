@@ -1,3 +1,20 @@
+# Devura 4.0.8
+
+Windows x64 and macOS Intel / Apple Silicon.
+
+- Fix Windows internal updates across installation and temporary folders on different drives.
+- Add full-page PNG screenshots for desktop, tablet and mobile, with a one-click option for all three.
+- Remove repeated stability delays during full-page capture while waiting for images, fonts and loading overlays.
+- Show capture status and a rotating spinner; correct question-mark separators.
+- Keep link previews inside the chat and preserve the visible browser page behind menus.
+- Continue annotation numbering across staged attachments and saved conversation history.
+- Place HTML visual controls in their own row and align the avatar with the visual heading in Persian and English.
+- Restore the full-size glass Assistant logo, theme colors and activity states.
+
+Windows: installer and complete no-install ZIP. macOS: DMG and ZIP for Intel (x64) and Apple Silicon (ARM64).
+
+Windows binaries are not publisher-signed. macOS packages use ad-hoc signatures and are not Apple-notarized.
+
 # Devura 4.0.7
 
 Windows x64 and macOS Intel / Apple Silicon.
