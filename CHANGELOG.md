@@ -1,3 +1,19 @@
+# Devura 4.0.6
+
+Windows x64 and macOS Intel / Apple Silicon.
+
+- Continue length-limited responses automatically and keep the configured output budget in Light mode.
+- Recover reasoning-only output limits without dropping unfinished HTML or code.
+- Render standard HTML answers as previews with working Code / Preview and enlarged popup controls.
+- Replace interface avatar WebGL rendering with lightweight vector graphics; keep historical avatars static.
+- Keep model choices visible and align mode sliders and provider setting descriptions.
+- Open independent new chats and new project dialogs.
+- Add FreeModel with its supplied logo.
+
+Windows: installer and complete no-install ZIP. macOS: DMG and ZIP for Intel (x64) and Apple Silicon (ARM64).
+
+Windows binaries are not publisher-signed. macOS packages use ad-hoc signatures and are not Apple-notarized.
+
 # Devura 4.0.5
 
 Windows x64 and macOS Intel / Apple Silicon.
