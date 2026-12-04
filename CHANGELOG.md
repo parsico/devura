@@ -1,3 +1,18 @@
+# Devura 4.0.5
+
+Windows x64 and macOS Intel / Apple Silicon.
+
+- Preserve unfinished Agent replies and tool progress when the app closes. Retry continues saved work.
+- Fix HTML visual Code / Preview switching and syntax highlighting.
+- Open enlarged visuals in a centered popup, with visible controls clear of the window buttons.
+- Restore visual toolbar hover controls.
+- Fix the Assistant popup, theme colors and settings layout.
+- Preserve model and effort selections in new chats.
+
+Windows: installer and complete no-install ZIP. macOS: DMG and ZIP for Intel (x64) and Apple Silicon (ARM64).
+
+Windows binaries are not publisher-signed. macOS packages use ad-hoc signatures and are not Apple-notarized.
+
 # Changelog
 
 ## 4.0.4
