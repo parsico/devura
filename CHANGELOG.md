@@ -1,5 +1,23 @@
 # Changelog
 
+## 4.0.4
+
+Desktop update for Windows x64 and macOS Intel / Apple Silicon.
+
+- Improve connected GitHub, Vercel and Cloudflare publishing and credential refresh.
+- Accept large reference images and prepare pasted images in a background worker.
+- Send attachments with steering messages and preserve queued work.
+- Add isolated HTML/CSS/JavaScript visuals inside chat.
+- Fix model effort selection, account recovery and project icon selection.
+- Align Agent responses, show waiting status and reduce repeated verification.
+- Disable interface motion in Optimize mode and reuse Agent browser tabs.
+- Improve desktop screenshots, tool image delivery and Computer Use input handling.
+
+Windows: installer and complete no-install ZIP. macOS: DMG and ZIP for x64 and ARM64.
+
+Windows binaries are not publisher-signed. macOS packages use ad-hoc signatures and are not Apple-notarized.
+
+
 ## 4.0.3
 
 - Add visual palettes, tables, matrices, periodic tables and connected diagrams.
