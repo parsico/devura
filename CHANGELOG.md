@@ -1,3 +1,20 @@
+# Devura 4.0.7
+
+Windows x64 and macOS Intel / Apple Silicon.
+
+- Add local freeze diagnostics with correlated CPU profiles, process memory, event-loop delay, task phases and exact build fingerprints.
+- Keep profiling windows and diagnostic retention bounded. No deliberate collection of chat bodies, API keys, screenshots or heap dumps; profiles can include local source paths and function names.
+- Pin Copilot response language through automatic recovery and keep private thought events separate from public messages.
+- Restore glass avatars, theme colors and message bounds aligned with the composer.
+- Throttle hidden browser pages and avoid overlapping status polling.
+- Continue incomplete HTML even when the provider incorrectly reports a normal stop.
+- Show short streamed replies immediately instead of holding their final characters until completion.
+- Restore the Restart Devura button after graphics optimization changes.
+
+Windows: installer and complete no-install ZIP. macOS: DMG and ZIP for Intel (x64) and Apple Silicon (ARM64).
+
+Windows binaries are not publisher-signed. macOS packages use ad-hoc signatures and are not Apple-notarized.
+
 # Devura 4.0.6
 
 Windows x64 and macOS Intel / Apple Silicon.
