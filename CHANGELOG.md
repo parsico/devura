@@ -1,3 +1,16 @@
+# Devura 4.0.9
+
+- Reduce browser overlay layout work during streamed responses.
+- Preserve sent messages and keep model selections stable.
+- Recall previous prompts with their attachments using Up and Down.
+- Convert large pasted text into numbered files with editable, bidirectional previews.
+- Add image cropping and Copy image actions.
+- Prefer native account image generation when available.
+- Refine glass avatar motion, progress bars and theme-colored text selection.
+- Execute project implementation requests in project files instead of printing code.
+
+Windows x64 installer and no-install ZIP. macOS Apple Silicon and Intel DMG/ZIP. Native runtime, file-write, speech and concurrent-chat checks are required before publication.
+
 # Devura 4.0.8
 
 Windows x64 and macOS Intel / Apple Silicon.
