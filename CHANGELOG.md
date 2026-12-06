@@ -78,6 +78,15 @@ Windows binaries are not publisher-signed. macOS packages use ad-hoc signatures 
 
 # Changelog
 
+## 4.0.10
+
+Cross-device account synchronization for themes, preferences, model providers, proxy configurations and portable account sessions.
+Encrypted SSH server settings, MCP configuration, skill files and plugin configuration synchronization.
+Conflict detection preserves offline edits and keeps account data separate.
+Updated appearance themes, model picker, Devura Free Chat restrictions and Premium connection handling.
+Windows x64 installer and no-install archive. Native macOS Intel and Apple Silicon DMG and update archives.
+
+
 ## 4.0.4
 
 Desktop update for Windows x64 and macOS Intel / Apple Silicon.
