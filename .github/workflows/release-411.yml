@@ -1,0 +1,91 @@
+name: Release desktop platforms
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: release-desktop-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: macos-15
+            platform: darwin
+            arch: arm64
+          - runner: macos-15-intel
+            platform: darwin
+            arch: x64
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 60
+    env:
+      DEVURA_SOURCE_SHA: 83b88a4a326b8dbac41caa73ba29543213022e60
+      CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+      USE_SYSTEM_FPM: 'true'
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: parsico/devura-engine
+          ref: 83b88a4a326b8dbac41caa73ba29543213022e60
+          token: ${{ secrets.DEVURA_RELEASE_411_TEMP }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          architecture: ${{ matrix.arch }}
+          cache: npm
+      - name: Native architecture
+        run: node -e "if(process.arch!=='${{ matrix.arch }}')throw Error('Incorrect native runner');console.log(process.platform,process.arch)"
+      - run: npm ci
+      - name: Linux build dependencies
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y git cmake build-essential ruby ruby-dev rpm libgtk-3-0 libnss3 libxss1 libxtst6 libasound2 libgbm1 libsecret-1-0 xvfb && sudo gem install fpm --no-document
+      - name: macOS build dependencies
+        if: runner.os == 'macOS'
+        run: brew install git cmake
+      - name: Rust toolchain
+        run: rustup toolchain install stable --profile minimal && rustup default stable && rustc -vV
+      - name: Stage native runtimes
+        run: node scripts/stage-release-platform.mjs
+      - name: Rebuild application
+        run: node scripts/build-macos-code.mjs
+      - name: Types and release regressions
+        run: npm run typecheck && node --import tsx --test --test-concurrency=2 tests/platform-runtime.test.ts tests/structured-diagram.test.ts tests/periodic-table.test.ts tests/activity-detail-text.test.ts tests/project-memory.test.ts tests/queue-scheduler.test.ts tests/queue-store.test.ts tests/queued-history.test.ts tests/agent-liveness.test.ts tests/native-request-policy.test.ts tests/provider-transform.test.ts tests/speech-audio.test.ts tests/steer-report.test.ts tests/rich-chat.test.ts tests/visible-response.test.ts tests/task-recovery.test.ts tests/message-retry.test.ts tests/chat-visual-output.test.ts tests/html-visual-fence.test.ts tests/execution-policy.test.ts tests/freeze-reporter.test.ts tests/user-language.test.ts tests/language-diagnostic.test.ts tests/account-acp.test.ts tests/chat-refresh.test.ts tests/project-execution.test.ts tests/pasted-text.test.ts tests/avatar-motion.test.ts tests/account-image-capability.test.ts tests/account-tools-services.test.ts tests/account-tools-sync.test.ts tests/account-settings-sync.test.ts tests/account-sync-portability.test.ts tests/account-sync-payload.test.ts tests/all-provider-login-lifecycle.test.ts tests/codex-login-callback-race.test.ts tests/account-isolation.test.ts tests/account-status-race.test.ts tests/account-cancel.test.ts tests/account-disconnect.test.ts tests/account-signin-failure.test.ts tests/copilot-login-settle.test.ts tests/free-cli-models.test.ts tests/free-browser.test.ts tests/macos-update.test.ts tests/desktop-update.test.ts tests/update-download-resume.test.ts tests/update-source.test.ts
+      - name: Package target architecture
+        run: npx electron-builder --config electron-builder.release.cjs --publish never
+      - name: Wrap Windows ARM64 installer with update handoff
+        if: runner.os == 'Windows'
+        run: node scripts/build-installer-shell.mjs --directory release/win32-arm64 --engine release/win32-arm64/Devura-Setup-4.0.11-windows-arm64.exe --output release/win32-arm64/Devura-Setup-4.0.11-windows-arm64.exe
+      - name: Verify packaged architecture and runtimes
+        run: node scripts/verify-release-package.mjs
+      - name: Verify macOS startup and application icon
+        if: runner.os == 'macOS'
+        run: DEVURA_MAC_APP="release/darwin-${{ matrix.arch }}/${{ matrix.arch == 'arm64' && 'mac-arm64' || 'mac' }}/Devura.app" node scripts/smoke-macos.mjs
+      - name: Verify packaged Agent and native file write
+        if: runner.os != 'Linux'
+        run: node tests/packaged-provider-worker-smoke.mjs
+      - name: Verify Linux packaged Agent and native file write
+        if: runner.os == 'Linux'
+        run: xvfb-run -a node tests/packaged-provider-worker-smoke.mjs
+      - name: Verify concurrent chats
+        if: runner.os != 'Linux'
+        run: node tests/concurrent-chats-smoke.mjs
+      - name: Verify Linux concurrent chats
+        if: runner.os == 'Linux'
+        run: xvfb-run -a node tests/concurrent-chats-smoke.mjs
+      - name: Verify speech runtime
+        run: node --import tsx tests/voxa-native-smoke.mts
+      - name: Verify native macOS update replacement
+        run: node --import tsx tests/macos-update-native-smoke.mts
+      - name: Checksums
+        run: node scripts/release-checksums.mjs
+      - name: Upload verified packages directly to release draft
+        run: node scripts/upload-release-draft.mjs
+        env:
+          GITHUB_SHA: ${{ env.DEVURA_SOURCE_SHA }}
+          PUBLIC_RELEASE_TOKEN: ${{ secrets.DEVURA_RELEASE_411_TEMP }}
