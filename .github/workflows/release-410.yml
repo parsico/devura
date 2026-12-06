@@ -21,7 +21,7 @@ jobs:
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 60
     env:
-      DEVURA_SOURCE_SHA: 75ab6c4efa013871403b861cfe043722a6ecf7d8
+      DEVURA_SOURCE_SHA: 9b3578e2040452ceed5bb8030d912cdee07cdcce
       CSC_IDENTITY_AUTO_DISCOVERY: 'false'
       USE_SYSTEM_FPM: 'true'
     defaults:
@@ -31,7 +31,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: parsico/devura-engine
-          ref: 75ab6c4efa013871403b861cfe043722a6ecf7d8
+          ref: 9b3578e2040452ceed5bb8030d912cdee07cdcce
           token: ${{ secrets.DEVURA_RELEASE_410_TEMP }}
           persist-credentials: false
       - uses: actions/setup-node@v4
