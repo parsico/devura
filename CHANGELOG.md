@@ -1,3 +1,19 @@
+# Devura 4.0.14
+
+- Keep Steer available during active tasks and preserve the original task alongside new instructions.
+- Start speech recognition only when needed and release its worker after recording; keep wake listening optional.
+- Pause offscreen chat animations and move native speech startup away from the main application thread.
+- Record managed child-process resource usage without blocking the interface.
+- Verify native packaged applications before publishing Windows, macOS and Linux releases.
+- Make connected-account synchronization optional and off by default on each device.
+- Keep browser sign-in callbacks alive during account polling and synchronization.
+- Repair empty settings dictionaries without changing real lists or deleting local settings.
+- Detect Chrome, Edge, Chromium and Brave for Devura Free, with private browser preparation when needed.
+- Guard Windows updates against leftover process locks and restore the previous application after failed installation.
+- Validate macOS updates before quitting, keep unique backups and record installation failures.
+- Allow native CLI executable selection on macOS and Linux.
+- Preserve update diagnostics after restart.
+
 # Devura 4.0.11 - 2026-12-07
 
 - Connected-account synchronization is now optional and disabled by default on each device. Settings, themes, SSH, MCP, skills and plugins continue syncing independently.
