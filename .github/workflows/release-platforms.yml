@@ -117,11 +117,14 @@ jobs:
         run: node scripts/build-macos-code.mjs
       - name: Type checks and regression tests
         run: npm run typecheck && node scripts/release-regressions.mjs
+      - name: Windows installer regression before packaging
+        if: runner.os == 'Windows'
+        run: node tests/installer-shell.mjs
       - name: Package target
         run: npx electron-builder --config electron-builder.release.cjs --publish never
       - name: Wrap and test Windows installer
         if: runner.os == 'Windows'
-        run: node scripts/build-installer-shell.mjs --directory release/win32-x64 && node tests/installer-shell.mjs
+        run: node scripts/build-installer-shell.mjs --directory release/win32-x64
       - name: Verify native packaged runtimes
         run: node scripts/verify-release-package.mjs
       - name: macOS startup and icon
