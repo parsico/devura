@@ -9,12 +9,12 @@
 
 ![محیط کاری دوورا شامل پروژه، چت و ابزارهای توسعه](docs/images/workspace.png)
 
-## تازه‌های ۴٫۰٫۴
+## تازه‌های ۴٫۰٫۱۱
 
-- نمایش طرح‌های سفارشی HTML/CSS/JavaScript در پیش‌نمایش ایزولهٔ چت، کنار نمودار و جدول و پالت.
-- پذیرش عکس‌های بزرگ، آماده‌سازی عکس‌های پیست‌شده در پس‌زمینه و Steer همراه پیوست.
-- اصلاح بازیابی حساب، انتشار با سرویس متصل، انتخاب حالت مدل و آیکن پروژه.
-- حالت Optimize بدون حرکت، وضعیت واضح تسک، تراز متن و کاهش بررسی‌ها و تب‌های تکراری.
+- سینک حساب‌های متصل اختیاری و پیش‌فرض خاموش است؛ سینک سایر تنظیمات مستقل ادامه دارد.
+- اصلاح خطای داده‌های سینک، ورود تکراری و برگشت از صفحهٔ ورود Codex.
+- بهبود آپدیت ویندوز، پشتیبان‌گیری و بازیابی نصاب، و جایگزینی برنامه هنگام آپدیت مک.
+- شناسایی و آماده‌سازی خودکار مرورگر موردنیاز دوورا رایگان.
 
 
 ## دانلود دوورا
@@ -24,9 +24,9 @@
 
 | System | Processor | Downloads |
 | --- | --- | --- |
-| Windows | x64 | [Installer](https://github.com/parsico/devura/releases/download/v4.0.10/Devura-Setup-4.0.10.exe) · [No-install ZIP](https://github.com/parsico/devura/releases/download/v4.0.10/Devura-4.0.10-no-install-x64.zip) |
-| macOS | Apple Silicon | [DMG](https://github.com/parsico/devura/releases/download/v4.0.10/Devura-4.0.10-macos-arm64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.10/Devura-4.0.10-macos-arm64.zip) |
-| macOS | Intel x64 | [DMG](https://github.com/parsico/devura/releases/download/v4.0.10/Devura-4.0.10-macos-x64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.10/Devura-4.0.10-macos-x64.zip) |
+| Windows | x64 | [Installer](https://github.com/parsico/devura/releases/download/v4.0.11/Devura-Setup-4.0.11.exe) · [No-install ZIP](https://github.com/parsico/devura/releases/download/v4.0.11/Devura-4.0.11-no-install-x64.zip) |
+| macOS | Apple Silicon | [DMG](https://github.com/parsico/devura/releases/download/v4.0.11/Devura-4.0.11-macos-arm64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.11/Devura-4.0.11-macos-arm64.zip) |
+| macOS | Intel x64 | [DMG](https://github.com/parsico/devura/releases/download/v4.0.11/Devura-4.0.11-macos-x64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.11/Devura-4.0.11-macos-x64.zip) |
 | Linux | x64 | [AppImage](https://github.com/parsico/devura/releases/download/v4.0.3/Devura-4.0.3-linux-x64.AppImage) · [deb](https://github.com/parsico/devura/releases/download/v4.0.3/Devura-4.0.3-linux-x64.deb) · [rpm](https://github.com/parsico/devura/releases/download/v4.0.3/Devura-4.0.3-linux-x64.rpm) · [tar.gz](https://github.com/parsico/devura/releases/download/v4.0.3/Devura-4.0.3-linux-x64.tar.gz) |
 | Linux | ARM64 | [AppImage](https://github.com/parsico/devura/releases/download/v4.0.3/Devura-4.0.3-linux-arm64.AppImage) · [deb](https://github.com/parsico/devura/releases/download/v4.0.3/Devura-4.0.3-linux-arm64.deb) · [rpm](https://github.com/parsico/devura/releases/download/v4.0.3/Devura-4.0.3-linux-arm64.rpm) · [tar.gz](https://github.com/parsico/devura/releases/download/v4.0.3/Devura-4.0.3-linux-arm64.tar.gz) |
 

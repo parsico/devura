@@ -1,4 +1,15 @@
+# Devura 4.0.11 - 2026-12-07
+
+- Connected-account synchronization is now optional and disabled by default on each device. Settings, themes, SSH, MCP, skills and plugins continue syncing independently.
+- Fixed account-sync payload compatibility and protected active provider sign-ins from background synchronization and duplicate connection attempts.
+- Fixed Codex local callback lifecycle and native CLI executable selection on macOS.
+- Improved Windows update handoff, child-process cleanup, installer backup, rollback and recovery diagnostics.
+- Improved macOS update staging, app validation, atomic replacement and recovery, including applications launched from mounted disk images.
+- Devura Free can locate supported installed browsers or prepare its required browser automatically.
+- Windows x64 installer and portable archive; native macOS Intel and Apple Silicon DMG and update archives.
+
 # Devura 4.0.9
+
 
 - Reduce browser overlay layout work during streamed responses.
 - Preserve sent messages and keep model selections stable.
