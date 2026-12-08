@@ -1,3 +1,14 @@
+# Devura 4.0.15
+
+- Keep saved Codex accounts visible when disconnected, renew expired sessions when possible and reconnect the selected account.
+- Recover false Codex read-only refusals through Devura's workspace tools while preserving permissions and stopping on actual denials.
+- Make settings synchronization manual by default, with separate upload and download actions and optional schedules of at least ten minutes.
+- Move synchronization settings into a compact dialog and keep connected-account sharing optional.
+- Show completed sentences during live responses without a word-by-word fade; preserve code, tables and saved partial progress.
+- Remember Devura Free consent across restarts, prepare its private browser when needed and forward the active app proxy.
+- Preserve Persian characters across Free response chunks and distinguish temporary throttling from exhausted usage limits.
+- Verify bundled provider icons, native application startup, workspace access and update packages before publication.
+
 # Devura 4.0.14
 
 - Keep Steer available during active tasks and preserve the original task alongside new instructions.

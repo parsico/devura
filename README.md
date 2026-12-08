@@ -9,34 +9,29 @@ Devura brings your AI models, coding accounts, project files, editor, terminal a
 
 ![Devura project workspace with editor, conversation and tools](docs/images/workspace.png)
 
-## What's new in 4.0.14
+## What's new in 4.0.15
 
-- Keep Steer available during active tasks and preserve the original task alongside new instructions.
-- Start speech recognition only when needed and release its worker after recording; keep wake listening optional.
-- Pause offscreen chat animations and move native speech startup away from the main application thread.
-- Record managed child-process resource usage without blocking the interface.
-- Verify native packaged applications before publishing Windows, macOS and Linux releases.
-- Make connected-account synchronization optional and off by default on each device.
-- Keep browser sign-in callbacks alive during account polling and synchronization.
-- Repair empty settings dictionaries without changing real lists or deleting local settings.
-- Detect Chrome, Edge, Chromium and Brave for Devura Free, with private browser preparation when needed.
-- Guard Windows updates against leftover process locks and restore the previous application after failed installation.
-- Validate macOS updates before quitting, keep unique backups and record installation failures.
-- Allow native CLI executable selection on macOS and Linux.
-- Preserve update diagnostics after restart.
+- Keep saved Codex accounts visible when disconnected, renew expired sessions when possible and reconnect the selected account.
+- Recover false Codex read-only refusals through Devura's workspace tools while preserving permissions and stopping on actual denials.
+- Make settings synchronization manual by default, with separate upload and download actions and optional schedules of at least ten minutes.
+- Move synchronization settings into a compact dialog and keep connected-account sharing optional.
+- Show completed sentences during live responses without a word-by-word fade; preserve code, tables and saved partial progress.
+- Remember Devura Free consent across restarts, prepare its private browser when needed and forward the active app proxy.
+- Preserve Persian characters across Free response chunks and distinguish temporary throttling from exhausted usage limits.
+- Verify bundled provider icons, native application startup, workspace access and update packages before publication.
 
 
 ## Download Devura
 Download versions for each platform are listed below.
 
 
-<p><a href="https://github.com/parsico/devura/releases/download/v4.0.14/Devura-Setup-4.0.14.exe"><img src="docs/badges/windows-download.svg" alt="Devura 4.0.11 for Windows"></a> <a href="https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-macos-arm64.dmg"><img src="docs/badges/macos-download.svg" alt="Devura 4.0.11 for macOS"></a> <a href="https://github.com/parsico/devura/releases/tag/v4.0.14"><img src="docs/badges/linux-download.svg" alt="Devura 4.0.3 for Linux"></a></p>
+<p><a href="https://github.com/parsico/devura/releases/download/v4.0.15/Devura-Setup-4.0.15.exe"><img src="docs/badges/windows-download.svg" alt="Devura 4.0.11 for Windows"></a> <a href="https://github.com/parsico/devura/releases/download/v4.0.15/Devura-4.0.15-macos-arm64.dmg"><img src="docs/badges/macos-download.svg" alt="Devura 4.0.11 for macOS"></a> <a href="https://github.com/parsico/devura/releases/tag/v4.0.14"><img src="docs/badges/linux-download.svg" alt="Devura 4.0.3 for Linux"></a></p>
 
 | System | Processor | Downloads |
 | --- | --- | --- |
-| Windows | x64 | [Installer](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-Setup-4.0.14.exe) · [No-install ZIP](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-no-install-x64.zip) |
-| macOS | Apple Silicon | [DMG](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-macos-arm64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-macos-arm64.zip) |
-| macOS | Intel x64 | [DMG](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-macos-x64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-macos-x64.zip) |
+| Windows | x64 | [Installer](https://github.com/parsico/devura/releases/download/v4.0.15/Devura-Setup-4.0.15.exe) · [No-install ZIP](https://github.com/parsico/devura/releases/download/v4.0.15/Devura-4.0.15-no-install-x64.zip) |
+| macOS | Apple Silicon | [DMG](https://github.com/parsico/devura/releases/download/v4.0.15/Devura-4.0.15-macos-arm64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.15/Devura-4.0.15-macos-arm64.zip) |
+| macOS | Intel x64 | [DMG](https://github.com/parsico/devura/releases/download/v4.0.15/Devura-4.0.15-macos-x64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.15/Devura-4.0.15-macos-x64.zip) |
 | Linux | x64 | [AppImage](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-linux-x64.AppImage) · [deb](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-linux-x64.deb) · [rpm](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-linux-x64.rpm) · [tar.gz](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-linux-x64.tar.gz) |
 | Linux | ARM64 | [AppImage](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-linux-arm64.AppImage) · [deb](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-linux-arm64.deb) · [rpm](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-linux-arm64.rpm) · [tar.gz](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-linux-arm64.tar.gz) |
 
