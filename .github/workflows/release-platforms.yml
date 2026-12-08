@@ -116,7 +116,7 @@ jobs:
       - name: Compile current source
         run: node scripts/build-macos-code.mjs
       - name: Type checks and regression tests
-        run: npm run typecheck && node scripts/release-regressions.mjs
+        run: npm run typecheck && node scripts/release-regressions.mjs && node --test tests/provider-icons.test.mjs
       - name: Windows installer regression before packaging
         if: runner.os == 'Windows'
         run: node tests/installer-shell.mjs
