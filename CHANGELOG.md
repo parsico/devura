@@ -1,3 +1,15 @@
+# Devura 4.0.16
+
+- Browse chat images with previous and next buttons, arrow keys and a position counter while retaining zoom, drag and image copying.
+- Generate images in Devura Free chat, save them with devura.me filenames and show Generating image while waiting.
+- Enable Free image tools only for image requests and bound stalled requests so ordinary chat can recover.
+- Organize projects into named groups with drag-and-drop, collapsible sections and single-line name dialogs.
+- Deliver Steer messages at safe tool boundaries, preserve the current plan and place subsequent replies after the steering message.
+- Show the running model in Agent activity and keep file-action feedback in floating tooltips instead of inline text.
+- Clean up account menus, remove unused account slots and prevent duplicate connected Codex accounts.
+- Revoke protected proxy connections when approvals change and block unsupported Antigravity internal-proxy routing.
+- Keep Devura Free out of project model menus, correct portable update detection and preserve chat positioning while typing.
+
 # Devura 4.0.15
 
 - Keep saved Codex accounts visible when disconnected, renew expired sessions when possible and reconnect the selected account.
