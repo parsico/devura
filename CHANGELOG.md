@@ -1,3 +1,14 @@
+# Devura 4.0.17
+
+- Stabilize proxy switching, failed connections and latency tests; wait for test cores to stop and prevent stale connection results.
+- Keep proxy tests out of the shared operation queue and recover cleanly when an upstream response is interrupted.
+- Deliver Agent text, tool progress and live command output while tasks run, including after Steer messages.
+- Render the latest five conversation pages and ten activity tasks, with load-more controls for older history.
+- Keep global, assigned-proxy and direct account routes separate, with blocked traffic when a required proxy is unavailable.
+- Match confirmation and text-entry dialogs to the active theme, including theme changes while a dialog is open.
+- Compact the Agent activity and progress panels; simplify the chat toolbar with a window action icon.
+- Improve image copying and downloads, clickable project files, chat search and Windows internal update recovery.
+
 # Devura 4.0.16
 
 - Browse chat images with previous and next buttons, arrow keys and a position counter while retaining zoom, drag and image copying.

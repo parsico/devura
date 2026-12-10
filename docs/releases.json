@@ -1,19 +1,19 @@
 {
   "targets": {
     "windows-x64": {
-      "version": "4.0.16",
+      "version": "4.0.17",
       "assets": [
         {
-          "name": "Devura-Setup-4.0.16.exe",
-          "size": 261920768,
-          "digest": "sha256:32e5ec6b55ea2173693faf5b4ffc8d9a95a04cf7a131df4d611f7577ca612c1f",
-          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-557553faca0241a9539a/Devura-Setup-4.0.16.exe"
+          "name": "Devura-Setup-4.0.17.exe",
+          "size": 261985792,
+          "digest": "sha256:6e73ae2063159d7369d82546fee580fc2e5308a389ec08f0a952e77e2e534ec9",
+          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-44826729da4deb260e83/Devura-Setup-4.0.17.exe"
         },
         {
-          "name": "Devura-4.0.16-no-install-x64.zip",
-          "size": 330003349,
-          "digest": "sha256:916fe6d9bc2b55bb14498908499e111c3349bc374dac6295aff7b151956835fa",
-          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-557553faca0241a9539a/Devura-4.0.16-no-install-x64.zip"
+          "name": "Devura-4.0.17-no-install-x64.zip",
+          "size": 330014813,
+          "digest": "sha256:2d7612c28f79c6caa138f6122f159267122343db1cabb02006fa5e7f5e2fb66c",
+          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-44826729da4deb260e83/Devura-4.0.17-no-install-x64.zip"
         }
       ]
     },
@@ -110,5 +110,5 @@
       ]
     }
   },
-  "latest": "4.0.16"
+  "latest": "4.0.17"
 }

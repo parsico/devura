@@ -9,28 +9,27 @@ Devura brings your AI models, coding accounts, project files, editor, terminal a
 
 ![Devura project workspace with editor, conversation and tools](docs/images/workspace.png)
 
-## What's new in 4.0.16
+## What's new in 4.0.17
 
-- Browse chat images with previous and next buttons, arrow keys and a position counter while retaining zoom, drag and image copying.
-- Generate images in Devura Free chat, save them with devura.me filenames and show Generating image while waiting.
-- Enable Free image tools only for image requests and bound stalled requests so ordinary chat can recover.
-- Organize projects into named groups with drag-and-drop, collapsible sections and single-line name dialogs.
-- Deliver Steer messages at safe tool boundaries, preserve the current plan and place subsequent replies after the steering message.
-- Show the running model in Agent activity and keep file-action feedback in floating tooltips instead of inline text.
-- Clean up account menus, remove unused account slots and prevent duplicate connected Codex accounts.
-- Revoke protected proxy connections when approvals change and block unsupported Antigravity internal-proxy routing.
-- Keep Devura Free out of project model menus, correct portable update detection and preserve chat positioning while typing.
+- Stabilize proxy switching, failed connections and latency tests; wait for test cores to stop and prevent stale connection results.
+- Keep proxy tests out of the shared operation queue and recover cleanly when an upstream response is interrupted.
+- Deliver Agent text, tool progress and live command output while tasks run, including after Steer messages.
+- Render the latest five conversation pages and ten activity tasks, with load-more controls for older history.
+- Keep global, assigned-proxy and direct account routes separate, with blocked traffic when a required proxy is unavailable.
+- Match confirmation and text-entry dialogs to the active theme, including theme changes while a dialog is open.
+- Compact the Agent activity and progress panels; simplify the chat toolbar with a window action icon.
+- Improve image copying and downloads, clickable project files, chat search and Windows internal update recovery.
 
 
 ## Download Devura
 Download versions for each platform are listed below.
 
 
-<p><a href="https://github.com/parsico/devura/releases/download/v4.0.16/Devura-Setup-4.0.16.exe"><img src="docs/badges/windows-download.svg" alt="Devura 4.0.11 for Windows"></a> <a href="https://github.com/parsico/devura/releases/download/v4.0.15/Devura-4.0.15-macos-arm64.dmg"><img src="docs/badges/macos-download.svg" alt="Devura 4.0.11 for macOS"></a> <a href="https://github.com/parsico/devura/releases/tag/v4.0.14"><img src="docs/badges/linux-download.svg" alt="Devura 4.0.3 for Linux"></a></p>
+<p><a href="https://github.com/parsico/devura/releases/download/v4.0.17/Devura-Setup-4.0.17.exe"><img src="docs/badges/windows-download.svg" alt="Devura 4.0.11 for Windows"></a> <a href="https://github.com/parsico/devura/releases/download/v4.0.15/Devura-4.0.15-macos-arm64.dmg"><img src="docs/badges/macos-download.svg" alt="Devura 4.0.11 for macOS"></a> <a href="https://github.com/parsico/devura/releases/tag/v4.0.14"><img src="docs/badges/linux-download.svg" alt="Devura 4.0.3 for Linux"></a></p>
 
 | System | Processor | Downloads |
 | --- | --- | --- |
-| Windows | x64 | [Installer](https://github.com/parsico/devura/releases/download/v4.0.16/Devura-Setup-4.0.16.exe) · [No-install ZIP](https://github.com/parsico/devura/releases/download/v4.0.16/Devura-4.0.16-no-install-x64.zip) |
+| Windows | x64 | [Installer](https://github.com/parsico/devura/releases/download/v4.0.17/Devura-Setup-4.0.17.exe) · [No-install ZIP](https://github.com/parsico/devura/releases/download/v4.0.17/Devura-4.0.17-no-install-x64.zip) |
 | macOS | Apple Silicon | [DMG](https://github.com/parsico/devura/releases/download/v4.0.15/Devura-4.0.15-macos-arm64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.15/Devura-4.0.15-macos-arm64.zip) |
 | macOS | Intel x64 | [DMG](https://github.com/parsico/devura/releases/download/v4.0.15/Devura-4.0.15-macos-x64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.15/Devura-4.0.15-macos-x64.zip) |
 | Linux | x64 | [AppImage](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-linux-x64.AppImage) · [deb](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-linux-x64.deb) · [rpm](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-linux-x64.rpm) · [tar.gz](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-linux-x64.tar.gz) |
