@@ -9,31 +9,31 @@ Devura brings your AI models, coding accounts, project files, editor, terminal a
 
 ![Devura project workspace with editor, conversation and tools](docs/images/workspace.png)
 
-## What's new in 4.0.18
+## What's new in 4.0.19
 
-- Copy sent images from their thumbnail or preview, and copy the currently selected gallery image without opening the message menu.
-- Add Copy and Paste to the embedded browser context menu, with commands bound to the clicked tab and image/link copy actions.
-- Stabilize proxy switching, failed connections and latency tests; wait for test cores to stop and prevent stale connection results.
-- Keep proxy tests out of the shared operation queue and recover cleanly when an upstream response is interrupted.
-- Deliver Agent text, tool progress and live command output while tasks run, including after Steer messages.
-- Render the latest five conversation pages and ten activity tasks, with load-more controls for older history.
-- Keep global, assigned-proxy and direct account routes separate, with blocked traffic when a required proxy is unavailable.
-- Match confirmation and text-entry dialogs to the active theme, including theme changes while a dialog is open.
-- Compact the Agent activity and progress panels; simplify the chat toolbar with a window action icon.
-- Improve image copying and downloads, clickable project files, chat search and Windows internal update recovery.
+- Release finished hidden Agent browser tabs and reclaim idle views without closing user tabs or active work.
+- Replace the continuously animated desktop halo with a lightweight static Computer Use indicator and narrow Windows drawing regions; close the desktop helper after the last task.
+- Reduce private Chromium background services, serialize disposable screenshot renderers, cap offscreen capture at 15 fps and reuse readiness measurements while preserving original screenshot pixels.
+- Generate commit subjects from actual changed lines and the selected model; commit renamed files together with their removed old paths.
+- Render HTML website links as safe clickable chat links while preserving literal code and rejecting unsafe destinations.
+- Display Devura Free consistently in model menus, expanded labels, tooltips and service errors without changing connection identifiers.
+- Record verified native ACP file patches even when the service auto-approves edits, restoring completion change cards and conflict-checked Undo.
+- Remove the 2 GB and 10,000-entry limits for disk-backed attachments; stream folder traversal and prevent recursive imports of attachment storage.
+- Hide popup scrollbars while retaining mouse, touch and keyboard scrolling.
+- Clean up private browser processes and temporary profiles after successful, cancelled or failed browser checks.
 
 
 ## Download Devura
 Download versions for each platform are listed below.
 
 
-<p><a href="https://github.com/parsico/devura/releases/download/v4.0.18/Devura-Setup-4.0.18.exe"><img src="docs/badges/windows-download.svg" alt="Devura 4.0.11 for Windows"></a> <a href="https://github.com/parsico/devura/releases/download/v4.0.18/Devura-4.0.18-macos-arm64.dmg"><img src="docs/badges/macos-download.svg" alt="Devura 4.0.11 for macOS"></a> <a href="https://github.com/parsico/devura/releases/tag/v4.0.14"><img src="docs/badges/linux-download.svg" alt="Devura 4.0.3 for Linux"></a></p>
+<p><a href="https://github.com/parsico/devura/releases/download/v4.0.19/Devura-Setup-4.0.19.exe"><img src="docs/badges/windows-download.svg" alt="Devura 4.0.11 for Windows"></a> <a href="https://github.com/parsico/devura/releases/download/v4.0.19/Devura-4.0.19-macos-arm64.dmg"><img src="docs/badges/macos-download.svg" alt="Devura 4.0.11 for macOS"></a> <a href="https://github.com/parsico/devura/releases/tag/v4.0.14"><img src="docs/badges/linux-download.svg" alt="Devura 4.0.3 for Linux"></a></p>
 
 | System | Processor | Downloads |
 | --- | --- | --- |
-| Windows | x64 | [Installer](https://github.com/parsico/devura/releases/download/v4.0.18/Devura-Setup-4.0.18.exe) · [No-install ZIP](https://github.com/parsico/devura/releases/download/v4.0.18/Devura-4.0.18-no-install-x64.zip) |
-| macOS | Apple Silicon | [DMG](https://github.com/parsico/devura/releases/download/v4.0.18/Devura-4.0.18-macos-arm64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.18/Devura-4.0.18-macos-arm64.zip) |
-| macOS | Intel x64 | [DMG](https://github.com/parsico/devura/releases/download/v4.0.18/Devura-4.0.18-macos-x64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.18/Devura-4.0.18-macos-x64.zip) |
+| Windows | x64 | [Installer](https://github.com/parsico/devura/releases/download/v4.0.19/Devura-Setup-4.0.19.exe) · [No-install ZIP](https://github.com/parsico/devura/releases/download/v4.0.19/Devura-4.0.19-no-install-x64.zip) |
+| macOS | Apple Silicon | [DMG](https://github.com/parsico/devura/releases/download/v4.0.19/Devura-4.0.19-macos-arm64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.19/Devura-4.0.19-macos-arm64.zip) |
+| macOS | Intel x64 | [DMG](https://github.com/parsico/devura/releases/download/v4.0.19/Devura-4.0.19-macos-x64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.19/Devura-4.0.19-macos-x64.zip) |
 | Linux | x64 | [AppImage](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-linux-x64.AppImage) · [deb](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-linux-x64.deb) · [rpm](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-linux-x64.rpm) · [tar.gz](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-linux-x64.tar.gz) |
 | Linux | ARM64 | [AppImage](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-linux-arm64.AppImage) · [deb](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-linux-arm64.deb) · [rpm](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-linux-arm64.rpm) · [tar.gz](https://github.com/parsico/devura/releases/download/v4.0.14/Devura-4.0.14-linux-arm64.tar.gz) |
 
