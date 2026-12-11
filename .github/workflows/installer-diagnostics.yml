@@ -1,0 +1,44 @@
+name: Published installer diagnostics
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  macos:
+    name: macOS installation ${{ matrix.arch }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include: [{"arch": "arm64", "runner": "macos-15", "zip": "https://github.com/parsico/devura/releases/download/v4.0.19/Devura-4.0.19-macos-arm64.zip", "zipsha": "f1f1210d1b68cff1bd202cfb1588b0ee0d5dcf8bac71074df3993d0980025aaa", "dmg": "https://github.com/parsico/devura/releases/download/v4.0.19/Devura-4.0.19-macos-arm64.dmg", "dmgsha": "646a2121cda68b780289cb581e354d86dd56c01357f18ab62d07beddceb05b38"}, {"arch": "x64", "runner": "macos-15-intel", "zip": "https://github.com/parsico/devura/releases/download/v4.0.19/Devura-4.0.19-macos-x64.zip", "zipsha": "6f743b55736c501001864117228ac27dcbdff3b0d2f25f3e6e8899ac650c583a", "dmg": "https://github.com/parsico/devura/releases/download/v4.0.19/Devura-4.0.19-macos-x64.dmg", "dmgsha": "37a1b765f44456caa4b45f9aa8bc84dda29a105e9b1ce8d060bba3687bfb9713"}]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 15
+    steps:
+      - name: Verify published archives and Gatekeeper assessment
+        env:
+          ZIP_URL: ${{ matrix.zip }}
+          ZIP_SHA: ${{ matrix.zipsha }}
+          DMG_URL: ${{ matrix.dmg }}
+          DMG_SHA: ${{ matrix.dmgsha }}
+        run: |
+          set -eu
+          cd "$RUNNER_TEMP"
+          mkdir devura-install-diagnostics
+          cd devura-install-diagnostics
+          curl --fail --location --retry 2 "$ZIP_URL" --output app.zip
+          echo "$ZIP_SHA  app.zip" | shasum -a 256 -c -
+          curl --fail --location --retry 2 "$DMG_URL" --output app.dmg
+          echo "$DMG_SHA  app.dmg" | shasum -a 256 -c -
+          hdiutil verify app.dmg
+          ditto -x -k app.zip extracted
+          APP="$PWD/extracted/Devura.app"
+          codesign --verify --deep --strict --verbose=2 "$APP"
+          codesign --display --verbose=4 "$APP" 2>&1
+          set +e
+          spctl --assess --type execute --verbose=4 "$APP" 2>&1
+          echo "GATEKEEPER_APP_EXIT=$?"
+          xcrun stapler validate "$APP" 2>&1
+          echo "NOTARIZATION_TICKET_EXIT=$?"
+          set -e
+          hdiutil attach -readonly -nobrowse -mountpoint "$PWD/mounted" app.dmg
+          codesign --verify --deep --strict --verbose=2 "$PWD/mounted/Devura.app"
+          hdiutil detach "$PWD/mounted"
