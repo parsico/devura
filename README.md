@@ -5,7 +5,7 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.fa.md">فارسی</a></p>
 <p align="center"><img src="https://img.shields.io/github/v/release/parsico/devura?label=Release&amp;color=b6cdeb&amp;labelColor=111b29" alt="Latest release"> <img src="https://img.shields.io/github/downloads/parsico/devura/total?color=a8cf8e&amp;labelColor=111b29" alt="Release downloads"> <a href="https://github.com/parsico/devura/stargazers"><img src="https://img.shields.io/github/stars/parsico/devura?color=e8ca7b&amp;labelColor=111b29" alt="GitHub stars"></a></p>
 
-Devura brings your AI models, coding accounts, project files, editor, terminal and browser into one desktop workspace. Work in Persian or English, follow real tool activity, and keep each conversation's model and draft independent.
+Devura brings your AI models, coding accounts, project files, editor, terminal and browser into one desktop workspace. Work in Persian or English, follow real tool activity, and keep each conversation's model and draft independent. 
 
 ![Devura project workspace with editor, conversation and tools](docs/images/workspace.png)
 
