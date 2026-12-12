@@ -9,7 +9,7 @@ Devura brings your AI models, coding accounts, project files, editor, terminal a
 
 ![Devura project workspace with editor, conversation and tools](docs/images/workspace.png)
 
-## What's new in 4.0.22
+### What's new in 4.0.22
 
 - Fix Windows archive-update startup with an independent native launcher that survives application exit and runs PowerShell without detached console startup.
 - Detect update helpers that exit before readiness, preserve startup diagnostics and keep the running application open when preparation fails.
