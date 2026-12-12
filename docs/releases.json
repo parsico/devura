@@ -52,63 +52,63 @@
       ]
     },
     "linux-x64": {
-      "version": "4.0.20",
+      "version": "4.0.22",
       "assets": [
         {
-          "name": "Devura-4.0.20-linux-x64.AppImage",
-          "size": 304410509,
-          "digest": "sha256:f9937ff029912d1ef423d1e0f3c51568e9cab103cfda1af9bf27b017cda28c45",
-          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-91e5dc0d32df6db8f4b8/Devura-4.0.20-linux-x64.AppImage"
+          "name": "Devura-4.0.22-linux-x64.AppImage",
+          "size": 304406280,
+          "digest": "sha256:e14aa8a46f92696bb27afc2086903278172410be727953cccf2a1fb58616b079",
+          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-ae21a1f7cf96006791cd/Devura-4.0.22-linux-x64.AppImage"
         },
         {
-          "name": "Devura-4.0.20-linux-x64.deb",
-          "size": 239657872,
-          "digest": "sha256:a21af9cec0b63b1b84b478b97b6364c77ba9644cbe56b1e0d62c411a809a5f8d",
-          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-91e5dc0d32df6db8f4b8/Devura-4.0.20-linux-x64.deb"
+          "name": "Devura-4.0.22-linux-x64.deb",
+          "size": 239658304,
+          "digest": "sha256:ecc92348e5dd243e0b350b77b4ab072b395e867763bca1d3f66851b67dfff782",
+          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-ae21a1f7cf96006791cd/Devura-4.0.22-linux-x64.deb"
         },
         {
-          "name": "Devura-4.0.20-linux-x64.rpm",
-          "size": 207880397,
-          "digest": "sha256:a9dcc78c3c779dd23aa604a755ca311d7a531c5269f160386a59344f8e0888f9",
-          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-91e5dc0d32df6db8f4b8/Devura-4.0.20-linux-x64.rpm"
+          "name": "Devura-4.0.22-linux-x64.rpm",
+          "size": 207875537,
+          "digest": "sha256:8a34ac769db1c2c4d89112d8f0fb7ddd142a9c1534a06f393da2e0c3a4123193",
+          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-ae21a1f7cf96006791cd/Devura-4.0.22-linux-x64.rpm"
         },
         {
-          "name": "Devura-4.0.20-linux-x64.tar.gz",
-          "size": 289476585,
-          "digest": "sha256:f591f9d8b9fb970b2406566344e3798992ca926952b135d2a67ecd5ec1cee7b1",
-          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-91e5dc0d32df6db8f4b8/Devura-4.0.20-linux-x64.tar.gz"
+          "name": "Devura-4.0.22-linux-x64.tar.gz",
+          "size": 289477209,
+          "digest": "sha256:be835f242664ef4e1f1675dc3ed236a092289fd9a41bcbfb5904e304afd87564",
+          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-ae21a1f7cf96006791cd/Devura-4.0.22-linux-x64.tar.gz"
         }
       ]
     },
     "linux-arm64": {
-      "version": "4.0.20",
+      "version": "4.0.22",
       "assets": [
         {
-          "name": "Devura-4.0.20-linux-arm64.AppImage",
-          "size": 300840681,
-          "digest": "sha256:23ebe7d50ff277323bf8979c9c4d7a685e90275235af37655aa4440f0836a671",
-          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-91e5dc0d32df6db8f4b8/Devura-4.0.20-linux-arm64.AppImage"
+          "name": "Devura-4.0.22-linux-arm64.AppImage",
+          "size": 300836868,
+          "digest": "sha256:7c7b790f52b4f9e53f99e9d6ce5a111e0d90b65dc60f3ea4a38539d0efa8f266",
+          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-ae21a1f7cf96006791cd/Devura-4.0.22-linux-arm64.AppImage"
         },
         {
-          "name": "Devura-4.0.20-linux-arm64.deb",
-          "size": 228121432,
-          "digest": "sha256:06cac3aff93ee0f56c751399d2dd0e6b7a6119b24ed7ee32645caff0cbcbe50b",
-          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-91e5dc0d32df6db8f4b8/Devura-4.0.20-linux-arm64.deb"
+          "name": "Devura-4.0.22-linux-arm64.deb",
+          "size": 228121748,
+          "digest": "sha256:0381b3da7d90b5782bd9ca83498bc814e128f9c2162695f0919dc167047e0cd6",
+          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-ae21a1f7cf96006791cd/Devura-4.0.22-linux-arm64.deb"
         },
         {
-          "name": "Devura-4.0.20-linux-arm64.rpm",
-          "size": 197128929,
-          "digest": "sha256:cbd727f5ff61880bc53aaac4f24461cc85524f0557af6dbbe89d5902600ba0c9",
-          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-91e5dc0d32df6db8f4b8/Devura-4.0.20-linux-arm64.rpm"
+          "name": "Devura-4.0.22-linux-arm64.rpm",
+          "size": 197127289,
+          "digest": "sha256:8cb64804c1d1a8ccdb4f902bdb8e8e4c79cbfc6b75c640830e2767489cebbd6a",
+          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-ae21a1f7cf96006791cd/Devura-4.0.22-linux-arm64.rpm"
         },
         {
-          "name": "Devura-4.0.20-linux-arm64.tar.gz",
-          "size": 285704554,
-          "digest": "sha256:2f7d17097a61c9a60586ef134801c626f102db9367107a0f28e9b0412daee98b",
-          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-91e5dc0d32df6db8f4b8/Devura-4.0.20-linux-arm64.tar.gz"
+          "name": "Devura-4.0.22-linux-arm64.tar.gz",
+          "size": 285702351,
+          "digest": "sha256:571e43737ae4860a71989de92391cdc40a4db06cbda1ff10fa32a2718636e56d",
+          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-ae21a1f7cf96006791cd/Devura-4.0.22-linux-arm64.tar.gz"
         }
       ]
     }
   },
-  "latest": "4.0.21"
+  "latest": "4.0.22"
 }

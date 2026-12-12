@@ -1,3 +1,19 @@
+# Devura 4.0.22
+
+- Fix Windows archive-update startup with an independent native launcher that survives application exit and runs PowerShell without detached console startup.
+- Detect update helpers that exit before readiness, preserve startup diagnostics and keep the running application open when preparation fails.
+- Verify the actual packaged Electron update handoff, replacement, backup and restart in release regression tests.
+- Release finished hidden Agent browser tabs and reclaim idle views without closing user tabs or active work.
+- Replace the continuously animated desktop halo with a lightweight static Computer Use indicator and narrow Windows drawing regions; close the desktop helper after the last task.
+- Reduce private Chromium background services, serialize disposable screenshot renderers, cap offscreen capture at 15 fps and reuse readiness measurements while preserving original screenshot pixels.
+- Generate commit subjects from actual changed lines and the selected model; commit renamed files together with their removed old paths.
+- Render HTML website links as safe clickable chat links while preserving literal code and rejecting unsafe destinations.
+- Display Devura Free consistently in model menus, expanded labels, tooltips and service errors without changing connection identifiers.
+- Record verified native ACP file patches even when the service auto-approves edits, restoring completion change cards and conflict-checked Undo.
+- Remove the 2 GB and 10,000-entry limits for disk-backed attachments; stream folder traversal and prevent recursive imports of attachment storage.
+- Hide popup scrollbars while retaining mouse, touch and keyboard scrolling.
+- Clean up private browser processes and temporary profiles after successful, cancelled or failed browser checks.
+
 # Devura 4.0.21
 
 - Fix Windows archive-update startup with an independent native launcher that survives application exit and runs PowerShell without detached console startup.
