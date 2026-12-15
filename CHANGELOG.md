@@ -1,3 +1,21 @@
+# Devura 4.0.24
+
+- Fix an Electron shutdown error when a Devura browser tab has already been closed, and safely clean up the remaining tabs on exit.
+- Choose and save the provider and model independently for each Agent step in the Devura Workflow editor.
+- Load specialist Agent tools on demand in compact contexts to preserve room for history and image references.
+- Preserve previous Agent replies and attachments across new messages, queued tasks and stale conversation updates; keep complete final answers and collapse only identified progress.
+- Restore conflict-checked Undo, serialize concurrent task snapshots and prevent no-op tasks from blocking earlier changes.
+- Add automatic API model discovery and manual model IDs, native Xingchi Codex routing and isolated custom-provider account settings.
+- Improve missing-usage API estimates with local BPE tokenization in an on-demand worker; keep provider reports and estimates separate.
+- Insert dictation at the caret or replace selected text; support text and image drag-and-drop in chat and task editors.
+- Fix copying and downloading sent screenshots and retain image navigation and attachment previews.
+- Ask before enabling automatic timeout continuation, exclude quota and manual stops, and notify when active tasks are interrupted.
+- Keep the Computer Use indicator stable between actions, pause on detected user intervention and offer a return-control confirmation.
+- Provide signed-in profile names to the assistant with response-language guidance and honor project accent colors as design defaults.
+- Generate conversation titles from project goals and conversation context while preserving manually assigned titles.
+- Unify themed prompts and action buttons, smooth positioned dropdowns, align model labels and compact progress panels.
+- Include the verified Windows update launcher and existing native platform startup, updater and Agent release checks.
+
 # Devura 4.0.23
 
 - Preserve previous Agent replies and attachments across new messages, queued tasks and stale conversation updates; keep complete final answers and collapse only identified progress.

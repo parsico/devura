@@ -9,8 +9,11 @@ Devura brings your AI models, coding accounts, project files, editor, terminal a
 
 ![Devura project workspace with editor, conversation and tools](docs/images/workspace.png)
 
-### What's new in 4.0.23
+### What's new in 4.0.24
 
+- Fix an Electron shutdown error when a Devura browser tab has already been closed, and safely clean up the remaining tabs on exit.
+- Choose and save the provider and model independently for each Agent step in the Devura Workflow editor.
+- Load specialist Agent tools on demand in compact contexts to preserve room for history and image references.
 - Preserve previous Agent replies and attachments across new messages, queued tasks and stale conversation updates; keep complete final answers and collapse only identified progress.
 - Restore conflict-checked Undo, serialize concurrent task snapshots and prevent no-op tasks from blocking earlier changes.
 - Add automatic API model discovery and manual model IDs, native Xingchi Codex routing and isolated custom-provider account settings.
@@ -29,15 +32,15 @@ Devura brings your AI models, coding accounts, project files, editor, terminal a
 Download versions for each platform are listed below.
 
 
-<p><a href="https://github.com/parsico/devura/releases/download/v4.0.23/Devura-Setup-4.0.23.exe"><img src="docs/badges/windows-download.svg" alt="Devura 4.0.11 for Windows"></a> <a href="https://github.com/parsico/devura/releases/download/v4.0.23/Devura-4.0.23-macos-arm64.dmg"><img src="docs/badges/macos-download.svg" alt="Devura 4.0.11 for macOS"></a> <a href="https://github.com/parsico/devura/releases/tag/v4.0.22"><img src="docs/badges/linux-download.svg" alt="Devura 4.0.3 for Linux"></a></p>
+<p><a href="https://github.com/parsico/devura/releases/download/v4.0.24/Devura-Setup-4.0.24.exe"><img src="docs/badges/windows-download.svg" alt="Devura 4.0.11 for Windows"></a> <a href="https://github.com/parsico/devura/releases/download/v4.0.24/Devura-4.0.24-macos-arm64.dmg"><img src="docs/badges/macos-download.svg" alt="Devura 4.0.11 for macOS"></a> <a href="https://github.com/parsico/devura/releases/tag/v4.0.24"><img src="docs/badges/linux-download.svg" alt="Devura 4.0.3 for Linux"></a></p>
 
 | System | Processor | Downloads |
 | --- | --- | --- |
-| Windows | x64 | [Installer](https://github.com/parsico/devura/releases/download/v4.0.23/Devura-Setup-4.0.23.exe) · [No-install ZIP](https://github.com/parsico/devura/releases/download/v4.0.23/Devura-4.0.23-no-install-x64.zip) |
-| macOS | Apple Silicon | [DMG](https://github.com/parsico/devura/releases/download/v4.0.23/Devura-4.0.23-macos-arm64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.23/Devura-4.0.23-macos-arm64.zip) |
-| macOS | Intel x64 | [DMG](https://github.com/parsico/devura/releases/download/v4.0.23/Devura-4.0.23-macos-x64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.23/Devura-4.0.23-macos-x64.zip) |
-| Linux | x64 | [AppImage](https://github.com/parsico/devura/releases/download/v4.0.22/Devura-4.0.22-linux-x64.AppImage) · [deb](https://github.com/parsico/devura/releases/download/v4.0.22/Devura-4.0.22-linux-x64.deb) · [rpm](https://github.com/parsico/devura/releases/download/v4.0.22/Devura-4.0.22-linux-x64.rpm) · [tar.gz](https://github.com/parsico/devura/releases/download/v4.0.22/Devura-4.0.22-linux-x64.tar.gz) |
-| Linux | ARM64 | [AppImage](https://github.com/parsico/devura/releases/download/v4.0.22/Devura-4.0.22-linux-arm64.AppImage) · [deb](https://github.com/parsico/devura/releases/download/v4.0.22/Devura-4.0.22-linux-arm64.deb) · [rpm](https://github.com/parsico/devura/releases/download/v4.0.22/Devura-4.0.22-linux-arm64.rpm) · [tar.gz](https://github.com/parsico/devura/releases/download/v4.0.22/Devura-4.0.22-linux-arm64.tar.gz) |
+| Windows | x64 | [Installer](https://github.com/parsico/devura/releases/download/v4.0.24/Devura-Setup-4.0.24.exe) · [No-install ZIP](https://github.com/parsico/devura/releases/download/v4.0.24/Devura-4.0.24-no-install-x64.zip) |
+| macOS | Apple Silicon | [DMG](https://github.com/parsico/devura/releases/download/v4.0.24/Devura-4.0.24-macos-arm64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.24/Devura-4.0.24-macos-arm64.zip) |
+| macOS | Intel x64 | [DMG](https://github.com/parsico/devura/releases/download/v4.0.24/Devura-4.0.24-macos-x64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.24/Devura-4.0.24-macos-x64.zip) |
+| Linux | x64 | [AppImage](https://github.com/parsico/devura/releases/download/v4.0.24/Devura-4.0.24-linux-x64.AppImage) · [deb](https://github.com/parsico/devura/releases/download/v4.0.24/Devura-4.0.24-linux-x64.deb) · [rpm](https://github.com/parsico/devura/releases/download/v4.0.24/Devura-4.0.24-linux-x64.rpm) · [tar.gz](https://github.com/parsico/devura/releases/download/v4.0.24/Devura-4.0.24-linux-x64.tar.gz) |
+| Linux | ARM64 | [AppImage](https://github.com/parsico/devura/releases/download/v4.0.24/Devura-4.0.24-linux-arm64.AppImage) · [deb](https://github.com/parsico/devura/releases/download/v4.0.24/Devura-4.0.24-linux-arm64.deb) · [rpm](https://github.com/parsico/devura/releases/download/v4.0.24/Devura-4.0.24-linux-arm64.rpm) · [tar.gz](https://github.com/parsico/devura/releases/download/v4.0.24/Devura-4.0.24-linux-arm64.tar.gz) |
 
 Native Windows ARM64 packages are not included: packaged Agent validation has not passed.
 
