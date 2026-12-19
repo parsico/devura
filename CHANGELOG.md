@@ -1,3 +1,12 @@
+# Devura 4.0.25
+
+- Send waiting tasks with the newly selected model for their conversation, while keeping the active turn on its current model.
+- Limit project file and removal guards to active work in the affected workspace, so unrelated projects remain editable.
+- Show the current Computer Use action above the chat composer and refresh desktop observations when control moves between tasks.
+- Bound the wait for provider response headers, retry temporary connection failures and report when Devura's proxy is unavailable.
+- Add Hard reset and Clear cache to the built-in browser tools.
+- Ask whether to stop task-managed local preview servers after the task completes.
+
 # Devura 4.0.24
 
 - Fix an Electron shutdown error when a Devura browser tab has already been closed, and safely clean up the remaining tabs on exit.

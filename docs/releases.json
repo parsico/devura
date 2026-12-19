@@ -1,53 +1,53 @@
 {
   "targets": {
     "windows-x64": {
-      "version": "4.0.24",
+      "version": "4.0.25",
       "assets": [
         {
-          "name": "Devura-Setup-4.0.24.exe",
-          "size": 285271040,
-          "digest": "sha256:ddc5a4d0950b67177dc7eb66539116e2fc2a7d5e0899d5581790a5ab42544b9a",
-          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-ad72edff934eeec20515/Devura-Setup-4.0.24.exe"
+          "name": "Devura-Setup-4.0.25.exe",
+          "size": 285600256,
+          "digest": "sha256:833aab2273c490c5922ad05d7be5e00e72dafcfdcf87400f44e6be59c9d74304",
+          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-12938855123beddc98a4/Devura-Setup-4.0.25.exe"
         },
         {
-          "name": "Devura-4.0.24-no-install-x64.zip",
-          "size": 363666685,
-          "digest": "sha256:60965deb7f28e2d12c2fa8c7469e596f41c8c77de1a7c7585bee12f656cd17b7",
-          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-ad72edff934eeec20515/Devura-4.0.24-no-install-x64.zip"
+          "name": "Devura-4.0.25-no-install-x64.zip",
+          "size": 364134446,
+          "digest": "sha256:28ddff5beb9e8a04675dddf6eaeeddbecc6a962eaa1bdc0244aa5f099431b8b1",
+          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-12938855123beddc98a4/Devura-4.0.25-no-install-x64.zip"
         }
       ]
     },
     "macos-arm64": {
-      "version": "4.0.24",
+      "version": "4.0.25",
       "assets": [
         {
-          "name": "Devura-4.0.24-macos-arm64.dmg",
-          "size": 310431867,
-          "digest": "sha256:bb4aab739478a31f9ff7733fe7b285b7e378ea32aaf871044719b0ed7a998236",
-          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-ad72edff934eeec20515/Devura-4.0.24-macos-arm64.dmg"
+          "name": "Devura-4.0.25-macos-arm64.dmg",
+          "size": 310900411,
+          "digest": "sha256:47b89ca48fcf93e13e8df2bf7540807712b1f38b5bdf625ccc060f48cabb9e03",
+          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-12938855123beddc98a4/Devura-4.0.25-macos-arm64.dmg"
         },
         {
-          "name": "Devura-4.0.24-macos-arm64.zip",
-          "size": 300009621,
-          "digest": "sha256:8358860c69de02e2ac7b79b7752312566db4a04ec509f97e6a22854b28b7beae",
-          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-ad72edff934eeec20515/Devura-4.0.24-macos-arm64.zip"
+          "name": "Devura-4.0.25-macos-arm64.zip",
+          "size": 300474980,
+          "digest": "sha256:34d26cbd57f1bc057bf7e6ac3d524e9ffb933556dfba13b364d0cf11a9031527",
+          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-12938855123beddc98a4/Devura-4.0.25-macos-arm64.zip"
         }
       ]
     },
     "macos-x64": {
-      "version": "4.0.24",
+      "version": "4.0.25",
       "assets": [
         {
-          "name": "Devura-4.0.24-macos-x64.dmg",
-          "size": 321392070,
-          "digest": "sha256:a2bd3af1732a36a0d8f7e60d8ed62c511feede339b896e3f5599578aa11573af",
-          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-ad72edff934eeec20515/Devura-4.0.24-macos-x64.dmg"
+          "name": "Devura-4.0.25-macos-x64.dmg",
+          "size": 321899707,
+          "digest": "sha256:3795f411dcdc84c95878fd8bcb7d042b779749f8bc26637729d740eac3ed12e1",
+          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-12938855123beddc98a4/Devura-4.0.25-macos-x64.dmg"
         },
         {
-          "name": "Devura-4.0.24-macos-x64.zip",
-          "size": 310956388,
-          "digest": "sha256:eec9835b5d2cebe0a445e73bf8663b28d2e12f3e427f628e8fdb3c93c1f54ba4",
-          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-ad72edff934eeec20515/Devura-4.0.24-macos-x64.zip"
+          "name": "Devura-4.0.25-macos-x64.zip",
+          "size": 311431697,
+          "digest": "sha256:9c39fc5b890c22144c883958d1f18dd1cc562f41ddd10341d0f8e2989e09ea08",
+          "browser_download_url": "https://github.com/parsico/devura/releases/download/untagged-12938855123beddc98a4/Devura-4.0.25-macos-x64.zip"
         }
       ]
     },
@@ -110,5 +110,5 @@
       ]
     }
   },
-  "latest": "4.0.24"
+  "latest": "4.0.25"
 }
