@@ -1,3 +1,13 @@
+# Devura 4.0.26
+
+- Inspect local Devura storage by category, find large items, and move selected temporary files or diagnostic reports to Trash.
+- Measure and clear the web cache from Settings without clearing browser cookies.
+- Jump to the latest message using a centered, theme-colored button with animated dots while the Agent works.
+- Add Pull and Open pull request to Source control alongside Push.
+- Use Freepi from Models & Providers with its official API, automatic model discovery and clearer request errors.
+- On Windows, show Tor connection progress and try official bridges when a direct connection stalls.
+- Guide Agents to install Python dependencies in the project environment and verify Word documents before delivering them.
+
 # Devura 4.0.25
 
 - Send waiting tasks with the newly selected model for their conversation, while keeping the active turn on its current model.
