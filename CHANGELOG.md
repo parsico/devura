@@ -1,3 +1,14 @@
+# Devura 4.0.27
+
+- Send messages immediately and stop tasks during connection or streaming.
+- Manage shared desktop queues, attachments, questions and permissions from Mobile Access.
+- View mobile tables and HTML, receive alerts and use synchronized chat settings.
+- Reduce animation load while preserving the latest jelly logo and thinking dots.
+- Pause computer control for questions and permissions, and bring Devura forward.
+- Customize the companion name, spoken replies and optional name listening.
+- Connect through WARP Masque or Iranian subscriptions with cancellable network recovery.
+- Use polished navigation tooltips and five additional notification sounds.
+
 # Devura 4.0.26
 
 - Inspect local Devura storage by category, find large items, and move selected temporary files or diagnostic reports to Trash.
