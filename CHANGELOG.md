@@ -1,3 +1,12 @@
+# Devura 4.0.28
+
+- Refresh account connections on proxy changes and distinguish network errors from sign-in issues.
+- Manage integrations in Models & Providers.
+- Set optional DNS addresses and clean up saved proxy connections in bulk.
+- Edit images in queued tasks and use a voice typing shortcut.
+- Reduce repetitive chat context and batch independent file reads.
+- Control radio visibility from Appearance and apply graphics preferences immediately.
+
 # Devura 4.0.27
 
 - Send messages immediately and stop tasks during connection or streaming.
