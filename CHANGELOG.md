@@ -1,3 +1,12 @@
+# Devura 4.0.29
+
+- Connect to Mobile Access over your local network or use Cloud with Premium.
+- Read earlier replies and preview chat attachments on your phone in Local mode.
+- Edit, reorder, pause and steer queued messages from Mobile Access.
+- Sync your mobile theme with desktop and find models by provider or search.
+- Save Project Instructions and store credentials separately in the encrypted project vault.
+- Steer a message while the queue is paused and keep copy menus visible above the sidebar.
+
 # Devura 4.0.28
 
 - Refresh account connections on proxy changes and distinguish network errors from sign-in issues.
