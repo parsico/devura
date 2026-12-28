@@ -1,3 +1,12 @@
+# Devura 4.0.31
+
+- Keep the complete agent reply visible in Mobile Access after a task finishes in Local or Cloud mode.
+- Reuse saved Secure Project Access entries from the access dialog and surface vault read failures.
+- Show desktop provider icons, including custom API icons, and install Mobile Access as a web app.
+- Open full previews from compact photo and file cards in Mobile Access.
+- Restore full-width desktop chat tables and center shorter tables in Mobile Access.
+- Avoid launching Edge for Devura Free requests on macOS to prevent its Keychain prompt.
+
 # Devura 4.0.29
 
 - Connect to Mobile Access over your local network or use Cloud with Premium.
