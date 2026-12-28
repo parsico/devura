@@ -1,5 +1,7 @@
 # Devura documentation
 
+[Workspace, hardware, music & video guide](workbench.md) · [راهنمای ورک‌اسپیس، سخت‌افزار، موسیقی و ویدیو](workbench.fa.md)
+
 Devura connects AI coding accounts and model APIs to a local desktop workspace.
 
 - [Desktop gallery](SCREENSHOTS.md) · [گالری فارسی](SCREENSHOTS.fa.md)

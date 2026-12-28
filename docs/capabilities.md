@@ -1,5 +1,7 @@
 # Capabilities and limits
 
+[Workspace, hardware, music & video guide](workbench.md) · [راهنمای ورک‌اسپیس، سخت‌افزار، موسیقی و ویدیو](workbench.fa.md)
+
 ## Work from a project folder
 
 Open a folder and start a conversation for each task. Chats keep their own model choices and drafts. Use Project Instructions for conventions such as test commands or naming rules. Keep passwords and tokens out of instructions, project memory and chat.

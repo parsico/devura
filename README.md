@@ -5,9 +5,23 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.fa.md">فارسی</a></p>
 <p align="center"><img src="https://img.shields.io/github/v/release/parsico/devura?label=Release&amp;color=b6cdeb&amp;labelColor=111b29" alt="Latest release"> <img src="https://img.shields.io/github/downloads/parsico/devura/total?color=a8cf8e&amp;labelColor=111b29" alt="Release downloads"> <a href="https://github.com/parsico/devura/stargazers"><img src="https://img.shields.io/github/stars/parsico/devura?color=e8ca7b&amp;labelColor=111b29" alt="GitHub stars"></a></p>
 
-Open a project in Devura, choose a coding account or model API and ask the agent to make a change. Review the code, run tests and check the result in the built-in browser. Follow the same conversation and edit its queue from your phone.
+Use one desktop workspace to write and test code, build firmware and produce a product video with 3D assets, music and narration. Follow the same project and manage its queue from your phone.
 
 ![Project chat and file inspector](docs/images/workspace.png)
+
+## What can you build in Devura?
+
+| Start with | Work in Devura | Take away |
+| --- | --- | --- |
+| A repository and a bug report | Trace a failing case, edit the implementation and rerun the test in the same workspace | A reviewable diff and test results |
+| A logo and a product story | Animate a 2D layout or light a 3D scene, mix audio and render with FFmpeg | An MP4 clip up to 60 seconds long |
+| A screen recording | Inspect a six-frame storyboard, trim the recording and time captions to speech | A storyboard PNG and an edited MP4 |
+| A soundtrack brief | Synthesize instrumental music and effects offline or request speech from a connected voice service | WAV or MP3 audio |
+| A sketch or product reference | Generate or edit an image, or build a model with named parts in Blender | A PNG or a GLB with editable Blender source |
+| A USB board | Find libraries, compile for a specific target and confirm the board and port before flashing | Firmware and compiler output |
+| An Android app | Select a connected device, install an approved APK, launch the package and read process logs | A reproducible device test |
+
+[Explore the hands-on guide](docs/workbench.md) · [Browse the desktop gallery](docs/SCREENSHOTS.md) · [Check requirements and limits](docs/capabilities.md)
 
 ## What's new in 4.0.31
 
