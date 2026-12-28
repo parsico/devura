@@ -5,11 +5,11 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.fa.md">فارسی</a></p>
 <p align="center"><img src="https://img.shields.io/github/v/release/parsico/devura?label=Release&amp;color=b6cdeb&amp;labelColor=111b29" alt="Latest release"> <img src="https://img.shields.io/github/downloads/parsico/devura/total?color=a8cf8e&amp;labelColor=111b29" alt="Release downloads"> <a href="https://github.com/parsico/devura/stargazers"><img src="https://img.shields.io/github/stars/parsico/devura?color=e8ca7b&amp;labelColor=111b29" alt="GitHub stars"></a></p>
 
-Devura brings your AI models, coding accounts, project files, editor, terminal and browser into one desktop workspace. Work in Persian or English, follow real tool activity, and keep each conversation's model and draft independent. 
+Open a project in Devura, choose a coding account or model API and ask the agent to make a change. Review the code, run tests and check the result in the built-in browser. Follow the same conversation and edit its queue from your phone.
 
-![Devura project workspace with editor, conversation and tools](docs/images/workspace.png)
+![Project chat and file inspector](docs/images/workspace.png)
 
-### What's new in 4.0.31
+## What's new in 4.0.31
 
 - Keep the complete agent reply visible in Mobile Access after a task finishes in Local or Cloud mode.
 - Reuse saved Secure Project Access entries from the access dialog and surface vault read failures.
@@ -18,12 +18,10 @@ Devura brings your AI models, coding accounts, project files, editor, terminal a
 - Restore full-width desktop chat tables and center shorter tables in Mobile Access.
 - Avoid launching Edge for Devura Free requests on macOS to prevent its Keychain prompt.
 
-
 ## Download Devura
 Download versions for each platform are listed below.
 
-
-<p><a href="https://github.com/parsico/devura/releases/download/v4.0.31/Devura-Setup-4.0.31.exe"><img src="docs/badges/windows-download.svg" alt="Devura 4.0.11 for Windows"></a> <a href="https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-macos-arm64.dmg"><img src="docs/badges/macos-download.svg" alt="Devura 4.0.11 for macOS"></a> <a href="https://github.com/parsico/devura/releases/tag/v4.0.31"><img src="docs/badges/linux-download.svg" alt="Devura 4.0.3 for Linux"></a></p>
+<p><a href="https://github.com/parsico/devura/releases/download/v4.0.31/Devura-Setup-4.0.31.exe"><img src="docs/badges/windows-download.svg" alt="Devura for Windows"></a> <a href="https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-macos-arm64.dmg"><img src="docs/badges/macos-download.svg" alt="Devura for macOS"></a> <a href="https://github.com/parsico/devura/releases/tag/v4.0.31"><img src="docs/badges/linux-download.svg" alt="Devura for Linux"></a></p>
 
 | System | Processor | Downloads |
 | --- | --- | --- |
@@ -42,6 +40,9 @@ Verify files against `SHA256SUMS.txt` on the release. Keep the complete applicat
 | Capability | What you can do |
 | --- | --- |
 | Projects and conversations | Work with local folders, independent chats, queues and per-chat model choices. |
+| Mobile Access | Follow live replies, read earlier messages and edit, reorder or pause the desktop queue from your phone. |
+| Project Instructions and Secure Project Access | Save project conventions and reuse named connections through the secure prompt. |
+| Workflows and SSH | Design workflows on a canvas and manage SSH server connections. |
 | Coding accounts and model APIs | Connect supported Codex, Claude Code, Antigravity or Copilot accounts, or configure a model provider. |
 | Editor, terminal and browser | Inspect and edit source, run commands and verify the rendered application. |
 | Visual chat | Read real color swatches, diagrams, charts and structured comparisons inside the conversation. |
@@ -58,37 +59,17 @@ Connected services have their own availability, pricing and usage limits. Genera
 3. Choose a project folder and model, set an appropriate access mode, and send your task.
 4. Inspect Activity and verify the files or running page before publishing changes.
 
-## Visual chat in 4.0.3
+## Continue on your phone
 
-The following screenshots use isolated demonstration data, not private user conversations.
+Open **Mobile Access** and keep the desktop app running. For Local mode, connect both devices to the same trusted network, scan the QR code and approve pairing. Local uses unencrypted HTTP. Cloud requires Premium.
 
-![Devura visual chat with color-coded periodic elements and palette swatches](docs/images/visual-chat-4.0.3.png)
+Tap a compatible attachment in Local mode to preview it. Choose **Install web app** in the sidebar for installation options.
 
-![Devura flowchart with terminators, input/output, a decision, storage and labeled branches](docs/images/flowchart-4.0.3.png)
+| Mobile Access on a trusted local network | TypeScript editor and terminal |
+| --- | --- |
+| ![Mobile Access on a trusted local network](docs/images/mobile-access.png) | ![TypeScript editor and terminal](docs/images/code-editor.png) |
 
-## A closer look
-
-Screenshots use a local demonstration workspace. Account status and service availability depend on your setup.
-
-![Devura on macOS Apple Silicon](docs/images/macos-apple-silicon.png)
-
-| Code editor & IntelliSense | Coding Agent accounts |
-| :---: | :---: |
-| ![Devura TypeScript code editor with syntax highlighting and project tools](docs/images/code-editor.png) | ![Codex, Claude Code, Antigravity and GitHub Copilot account integrations](docs/images/coding-accounts.png) |
-
-| Plugin Marketplace | Skills Marketplace |
-| :---: | :---: |
-| ![Devura plugin marketplace with MCP-powered developer tools](docs/images/plugin-marketplace.png) | ![Discover and install project skills from skills.sh](docs/images/skills-marketplace.png) |
-
-| Themes & personalization | Model providers |
-| :---: | :---: |
-| ![Devura desktop themes and appearance settings](docs/images/appearance.png) | ![AI model provider configuration in Devura](docs/images/model-providers.png) |
-
-| Network & proxy profiles | Project conversations |
-| :---: | :---: |
-| ![Devura proxy profiles and network subscription settings](docs/images/network-profiles.png) | ![AI project conversation with file references and message composer](docs/images/chat.png) |
-
-<p align="center"><a href="docs/SCREENSHOTS.md">View the full screenshot gallery &nearr;</a></p>
+Captured on Windows with Devura 4.0.31 using a sample project and conversation. [View all nine screenshots](docs/SCREENSHOTS.md)
 
 ## Compatibility and trust
 

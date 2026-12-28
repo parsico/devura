@@ -2,8 +2,9 @@
 
 Devura connects AI coding accounts and model APIs to a local desktop workspace.
 
+- [Desktop gallery](SCREENSHOTS.md) · [گالری فارسی](SCREENSHOTS.fa.md)
 - [Installation](installation.md): supported packages, architecture selection and verification.
-- [Capabilities](capabilities.md): projects, models, queues, rich chat and platform limits.
+- [Capabilities](capabilities.md): Mobile Access, project instructions, saved connections, queues, rich chat and platform limits.
 - [Troubleshooting](troubleshooting.md): activity output, steering, updates and dictation.
 - [Release history](../CHANGELOG.md).
 

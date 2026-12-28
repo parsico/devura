@@ -1,42 +1,41 @@
 # Devura screenshots
 
-[Back to the overview](../README.md) | [Persian gallery](SCREENSHOTS.fa.md)
+[Overview](../README.md) · [گالری فارسی](SCREENSHOTS.fa.md)
 
-Captured from the published Devura 4.0.0 Windows application with local demonstration data. No personal accounts or API keys are shown.
+Captured on Windows with Devura 4.0.31 using a sample project and conversation.
 
-## Workspace
+## Project chat and file inspector
 
-![Devura - Workspace](images/workspace.png)
+![Project chat and file inspector](images/workspace.png)
 
-## Project conversation
+## TypeScript editor and terminal
 
-![Devura - Project conversation](images/chat.png)
+![TypeScript editor and terminal](images/code-editor.png)
 
-## Code editor and IntelliSense
+## Mobile Access on a trusted local network
 
-![Devura - Code editor and IntelliSense](images/code-editor.png)
+![Mobile Access on a trusted local network](images/mobile-access.png)
 
-## Coding Agent accounts
+## Models & Providers and coding accounts
 
-![Devura - Coding Agent accounts](images/coding-accounts.png)
+![Models & Providers and coding accounts](images/coding-accounts.png)
+
+## Workflow canvas
+
+![Workflow canvas](images/workflows.png)
+
+## Themes and text size
+
+![Themes and text size](images/appearance.png)
+
+## Proxy, DNS and VPN settings
+
+![Proxy, DNS and VPN settings](images/network-profiles.png)
+
+## SSH server management
+
+![SSH server management](images/ssh.png)
 
 ## Plugin Marketplace
 
-![Devura - Plugin Marketplace](images/plugin-marketplace.png)
-
-## Skills Marketplace
-
-![Devura - Skills Marketplace](images/skills-marketplace.png)
-
-## Themes and appearance
-
-![Devura - Themes and appearance](images/appearance.png)
-
-## AI model providers
-
-![Devura - AI model providers](images/model-providers.png)
-
-## Network and proxy profiles
-
-![Devura - Network and proxy profiles](images/network-profiles.png)
-
+![Plugin Marketplace](images/plugin-marketplace.png)

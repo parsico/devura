@@ -5,23 +5,27 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.fa.md">فارسی</a></p>
 <p align="center"><img src="https://img.shields.io/github/v/release/parsico/devura?label=Release&amp;color=b6cdeb&amp;labelColor=111b29" alt="Latest release"> <img src="https://img.shields.io/github/downloads/parsico/devura/total?color=a8cf8e&amp;labelColor=111b29" alt="Release downloads"> <a href="https://github.com/parsico/devura/stargazers"><img src="https://img.shields.io/github/stars/parsico/devura?color=e8ca7b&amp;labelColor=111b29" alt="GitHub stars"></a></p>
 
-دوورا یک محیط دسکتاپ کدنویسی با هوش مصنوعی است که مدل‌ها، حساب‌های کدنویسی، فایل‌های پروژه، ویرایشگر، ترمینال و مرورگر را در یک فضای کاری کنار هم قرار می‌دهد. مکالمه‌های فارسی و انگلیسی، صف کارها و انتخاب مستقل مدل در هر چت پشتیبانی می‌شوند.
+در Devura برای هر پروژه گفت‌وگوهای جدا بسازید، مدل دلخواهتان را انتخاب کنید و تغییرات را در ویرایشگر و مرورگر بررسی کنید. از گوشی هم می‌توانید پاسخ ایجنت را بخوانید و صف پیام‌های همان پروژه را ویرایش کنید.
 
-![محیط کاری دوورا شامل پروژه، چت و ابزارهای توسعه](docs/images/workspace.png)
+![گفت‌وگوی پروژه و فهرست فایل‌ها](docs/images/workspace.png)
 
 ## تازه‌های ۴٫۰٫۳۱
 
-[جزئیات نسخه و فایل‌های دانلود](https://github.com/parsico/devura/releases/tag/v4.0.31)
+- پاسخ کامل ایجنت پس از پایان کار در هر دو حالت Local و Cloud باقی می‌ماند.
+- می‌توانید دسترسی ذخیره‌شده را در پنجرهٔ درخواست انتخاب کنید. خطاهای خواندن مخزن امن هم نمایش داده می‌شوند.
+- آیکن ارائه‌دهنده‌ها، نصب وب‌اپ و پیش‌نمایش پیوست‌های محلی به موبایل اضافه شده‌اند.
+- جدول‌های دسکتاپ تمام عرض پیام را می‌گیرند و جدول‌های کوتاه موبایل وسط‌چین می‌شوند.
+- در مک، Devura Free برای جلوگیری از پیام Keychain دیگر Edge را اجرا نمی‌کند.
 
+[جزئیات نسخه و فایل‌های دانلود](https://github.com/parsico/devura/releases/tag/v4.0.31)
 
 ## دانلود دوورا
 
+بستهٔ مناسب سیستم‌عامل و پردازندهٔ خود را انتخاب کنید.
 
-نسخهٔ ۴٫۰٫۱۴ برای ویندوز، مک و لینوکس در دسترس است.
-
-| System | Processor | Downloads |
+| سیستم‌عامل | پردازنده | دانلود |
 | --- | --- | --- |
-| Windows | x64 | [Installer](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-Setup-4.0.31.exe) · [No-install ZIP](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-no-install-x64.zip) |
+| Windows | x64 | [نصاب](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-Setup-4.0.31.exe) · [بدون نصب](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-no-install-x64.zip) |
 | macOS | Apple Silicon | [DMG](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-macos-arm64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-macos-arm64.zip) |
 | macOS | Intel x64 | [DMG](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-macos-x64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-macos-x64.zip) |
 | Linux | x64 | [AppImage](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-linux-x64.AppImage) · [deb](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-linux-x64.deb) · [rpm](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-linux-x64.rpm) · [tar.gz](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-linux-x64.tar.gz) |
@@ -36,6 +40,9 @@
 | بخش | کاربرد |
 | --- | --- |
 | پروژه و مکالمه | پوشه‌های محلی، چت‌های مستقل، صف پیام و مدل جدا برای هر چت |
+| دسترسی موبایل | مشاهدهٔ تاریخچه و پاسخ زنده، ویرایش و جابه‌جایی پیام‌های صف و توقف یا ادامهٔ صف از گوشی |
+| دستورالعمل و دسترسی پروژه | ثبت قواعد پروژه و انتخاب اتصال ذخیره‌شده در فرم امن |
+| گردش کار و سرور | طراحی گردش کار و مدیریت اتصال‌های SSH |
 | حساب و مدل | اتصال حساب‌های پشتیبانی‌شدهٔ Codex، Claude Code، Antigravity و Copilot یا ارائه‌دهندهٔ API |
 | ویرایشگر و ابزارها | بررسی و ویرایش کد، اجرای فرمان و بررسی خروجی در مرورگر |
 | چت بصری | نمایش پالت، نمودار، جدول، ماتریس و ارتباط بین گره‌ها |
@@ -52,37 +59,17 @@
 ۳. پوشهٔ پروژه، مدل و سطح دسترسی مناسب را انتخاب کنید و درخواست را بفرستید.
 ۴. پیش از انتشار تغییرات، نتیجه را در Activity، فایل‌ها و صفحهٔ اجراشده بررسی کنید.
 
-## نمونهٔ پاسخ‌های بصری
+## ادامهٔ کار از گوشی
 
-این تصاویر از دادهٔ نمایشی و محیط آزمایش جدا گرفته شده‌اند.
+در دسکتاپ **Mobile Access** را باز کنید. برای اتصال محلی، هر دو دستگاه را به یک شبکهٔ مطمئن وصل کنید، کد QR را اسکن کنید و درخواست اتصال را تأیید کنید. برنامهٔ دسکتاپ باید باز بماند. ارتباط محلی از HTTP بدون رمزگذاری استفاده می‌کند. حالت Cloud به اشتراک Premium نیاز دارد.
 
-![پاسخ بصری دوورا با خانه‌های رنگی جدول تناوبی و پالت](docs/images/visual-chat-4.0.3.png)
+در حالت Local با لمس کارت پیوست، پیش‌نمایش فایل‌های سازگار را ببینید. برای نصب وب‌اپ از منوی کناری **Install web app** را انتخاب کنید.
 
-![فلوچارت دوورا با نمادهای استاندارد و اتصال گره‌ها](docs/images/flowchart-4.0.3.png)
+| اتصال موبایل در شبکهٔ محلی مطمئن | ویرایشگر TypeScript و ترمینال |
+| --- | --- |
+| ![اتصال موبایل در شبکهٔ محلی مطمئن](docs/images/mobile-access.png) | ![ویرایشگر TypeScript و ترمینال](docs/images/code-editor.png) |
 
-## نگاهی به برنامه
-
-تصاویر با یک پروژهٔ نمایشی محلی گرفته شده‌اند؛ وضعیت حساب‌ها و امکانات هر سرویس به تنظیمات شما بستگی دارد.
-
-![دوورا روی مک اپل سیلیکون](docs/images/macos-apple-silicon.png)
-
-| ویرایشگر کد و IntelliSense | اتصال حساب ایجنت‌ها |
-| :---: | :---: |
-| ![ویرایشگر کد دوورا با رنگ‌بندی TypeScript و ابزارهای پروژه](docs/images/code-editor.png) | ![اتصال Codex و Claude Code و Antigravity و GitHub Copilot در دوورا](docs/images/coding-accounts.png) |
-
-| مارکت‌پلیس پلاگین‌ها | مارکت‌پلیس اسکیل‌ها |
-| :---: | :---: |
-| ![مارکت‌پلیس پلاگین‌های دوورا و ابزارهای MCP](docs/images/plugin-marketplace.png) | ![مرور و نصب اسکیل‌های skills.sh برای پروژه](docs/images/skills-marketplace.png) |
-
-| تم‌ها و شخصی‌سازی | ارائه‌دهندگان و مدل‌ها |
-| :---: | :---: |
-| ![تنظیمات تم و شخصی‌سازی محیط دوورا](docs/images/appearance.png) | ![تنظیم ارائه‌دهندگان و مدل‌های هوش مصنوعی در دوورا](docs/images/model-providers.png) |
-
-| شبکه و پروکسی | گفتگوی پروژه |
-| :---: | :---: |
-| ![مدیریت پروکسی و اشتراک‌های شبکهٔ دوورا](docs/images/network-profiles.png) | ![گفتگوی ایجنت با لینک فایل‌های پروژه و ورودی پیام](docs/images/chat.png) |
-
-<p align="center"><a href="docs/SCREENSHOTS.fa.md">مشاهدهٔ گالری کامل تصاویر ↗</a></p>
+تصاویر نسخهٔ ۴٫۰٫۳۱ ویندوز با پروژه و گفت‌وگوی نمونه ثبت شده‌اند. [نمایش هر ۹ تصویر](docs/SCREENSHOTS.fa.md)
 
 ## سازگاری و محدودیت‌ها
 

@@ -1,44 +1,41 @@
-# گالری تصاویر دوورا
+# گالری Devura
 
-تصاویر تازه از نسخهٔ منتشرشدهٔ ۴٫۰٫۰ ویندوز، با داده‌های نمایشی محلی گرفته شده‌اند.
+[معرفی فارسی](../README.fa.md) · [English](SCREENSHOTS.md)
 
-[English](SCREENSHOTS.md) | [README](../README.fa.md)
+تصاویر نسخهٔ ۴٫۰٫۳۱ ویندوز با پروژه و گفت‌وگوی نمونه ثبت شده‌اند.
 
-تصاویر واقعی از برنامه با یک پروژهٔ نمایشی محلی؛ بدون اطلاعات شخصی یا کلیدهای دسترسی.
+## گفت‌وگوی پروژه و فهرست فایل‌ها
 
-## فضای کاری
+![گفت‌وگوی پروژه و فهرست فایل‌ها](images/workspace.png)
 
-![فضای کاری](images/workspace.png)
+## ویرایشگر TypeScript و ترمینال
 
-## گفتگوی پروژه
+![ویرایشگر TypeScript و ترمینال](images/code-editor.png)
 
-![گفتگوی پروژه](images/chat.png)
+## اتصال موبایل در شبکهٔ محلی مطمئن
 
-## ویرایشگر کد و IntelliSense
+![اتصال موبایل در شبکهٔ محلی مطمئن](images/mobile-access.png)
 
-![ویرایشگر کد و IntelliSense](images/code-editor.png)
+## مدل‌ها، ارائه‌دهنده‌ها و حساب‌های کدنویسی
 
-## حساب‌های برنامه‌نویسی
+![مدل‌ها، ارائه‌دهنده‌ها و حساب‌های کدنویسی](images/coding-accounts.png)
 
-![حساب‌های برنامه‌نویسی](images/coding-accounts.png)
+## صفحهٔ طراحی گردش کار
 
-## مارکت‌پلیس پلاگین‌ها
+![صفحهٔ طراحی گردش کار](images/workflows.png)
 
-![مارکت‌پلیس پلاگین‌ها](images/plugin-marketplace.png)
+## تم‌ها و اندازهٔ متن
 
-## مارکت‌پلیس اسکیل‌ها
+![تم‌ها و اندازهٔ متن](images/appearance.png)
 
-![مارکت‌پلیس اسکیل‌ها](images/skills-marketplace.png)
+## تنظیمات پروکسی، DNS و VPN
 
-## تم‌ها و ظاهر
+![تنظیمات پروکسی، DNS و VPN](images/network-profiles.png)
 
-![تم‌ها و ظاهر](images/appearance.png)
+## مدیریت سرورهای SSH
 
-## ارائه‌دهندگان مدل
+![مدیریت سرورهای SSH](images/ssh.png)
 
-![ارائه‌دهندگان مدل](images/model-providers.png)
+## بازار افزونه‌ها
 
-## شبکه و پروکسی
-
-![شبکه و پروکسی](images/network-profiles.png)
-
+![بازار افزونه‌ها](images/plugin-marketplace.png)
