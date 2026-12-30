@@ -1,3 +1,17 @@
+# Devura 4.0.32
+
+- Native account image generation is enabled when supported by the connected provider, independently of the shared image API.
+- Send a project folder directly to another signed-in Devura device on your local network.
+- Project Instructions lists masked login details from user and agent messages in this project.
+- Typing and streaming replies in long chats now require less rendering work.
+- Mobile Access shows live tasks and lets you answer agent questions and approval requests.
+- Final replies are preserved when a task ends during streaming or after recovery.
+- Updates wait for active tasks and resume the queue after restart unless paused manually.
+- Search chats by project and switch between all, pinned and archived conversations.
+- Computer Use has larger live text, centered minimization and updated macOS support.
+- Antigravity sign-in uses separate local data and supports Google verification links.
+- Undo and redo image edits with keyboard shortcuts and preview hex colors in chat.
+
 # Devura 4.0.31
 
 - Keep the complete agent reply visible in Mobile Access after a task finishes in Local or Cloud mode.

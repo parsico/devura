@@ -23,15 +23,10 @@
 
 [راهنمای عملی و نمونه‌درخواست‌ها](docs/workbench.fa.md) · [گالری محیط برنامه](docs/SCREENSHOTS.fa.md) · [پیش‌نیازها و محدودیت‌ها](docs/capabilities.md)
 
-## تازه‌های ۴٫۰٫۳۱
+## تازه‌های ۴٫۰٫۳۲
 
-- پاسخ کامل ایجنت پس از پایان کار در هر دو حالت Local و Cloud باقی می‌ماند.
-- می‌توانید دسترسی ذخیره‌شده را در پنجرهٔ درخواست انتخاب کنید. خطاهای خواندن مخزن امن هم نمایش داده می‌شوند.
-- آیکن ارائه‌دهنده‌ها، نصب وب‌اپ و پیش‌نمایش پیوست‌های محلی به موبایل اضافه شده‌اند.
-- جدول‌های دسکتاپ تمام عرض پیام را می‌گیرند و جدول‌های کوتاه موبایل وسط‌چین می‌شوند.
-- در مک، Devura Free برای جلوگیری از پیام Keychain دیگر Edge را اجرا نمی‌کند.
+[جزئیات نسخه و فایل‌های دانلود](https://github.com/parsico/devura/releases/tag/v4.0.32)
 
-[جزئیات نسخه و فایل‌های دانلود](https://github.com/parsico/devura/releases/tag/v4.0.31)
 
 ## دانلود دوورا
 
@@ -39,9 +34,9 @@
 
 | سیستم‌عامل | پردازنده | دانلود |
 | --- | --- | --- |
-| Windows | x64 | [نصاب](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-Setup-4.0.31.exe) · [بدون نصب](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-no-install-x64.zip) |
-| macOS | Apple Silicon | [DMG](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-macos-arm64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-macos-arm64.zip) |
-| macOS | Intel x64 | [DMG](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-macos-x64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-macos-x64.zip) |
+| Windows | x64 | [نصاب](https://github.com/parsico/devura/releases/download/v4.0.32/Devura-Setup-4.0.32.exe) · [بدون نصب](https://github.com/parsico/devura/releases/download/v4.0.32/Devura-4.0.32-no-install-x64.zip) |
+| macOS | Apple Silicon | [DMG](https://github.com/parsico/devura/releases/download/v4.0.32/Devura-4.0.32-macos-arm64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.32/Devura-4.0.32-macos-arm64.zip) |
+| macOS | Intel x64 | [DMG](https://github.com/parsico/devura/releases/download/v4.0.32/Devura-4.0.32-macos-x64.dmg) · [ZIP](https://github.com/parsico/devura/releases/download/v4.0.32/Devura-4.0.32-macos-x64.zip) |
 | Linux | x64 | [AppImage](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-linux-x64.AppImage) · [deb](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-linux-x64.deb) · [rpm](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-linux-x64.rpm) · [tar.gz](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-linux-x64.tar.gz) |
 | Linux | ARM64 | [AppImage](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-linux-arm64.AppImage) · [deb](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-linux-arm64.deb) · [rpm](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-linux-arm64.rpm) · [tar.gz](https://github.com/parsico/devura/releases/download/v4.0.31/Devura-4.0.31-linux-arm64.tar.gz) |
 
